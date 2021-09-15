@@ -23,3 +23,4 @@ Golden eagles can be tamed with raw rabbit, porkchop or chicken. Tamed golden ea
 Because of their versatile nature, golden eagles are planned to spawn in a variety types of biomes, including plains, forests, mountains, sandy biomes and wastelands. They will spawn solitary or in pairs. Their default spawn weight is 8.
 
 ## Gallery
+<img src="https://i.imgur.com/WHhzvwP.png" width=300 > <img src="https://i.imgur.com/uLr20Op.png" width=300> <img src="https://i.imgur.com/rQ7Fdsk.png" width=300> <img src="https://i.imgur.com/AFF2OKB.png" width = 200>
