@@ -23,3 +23,4 @@ Steller's sea eagles can be tamed with raw fish. Tamed Steller's sea eagles no l
 Steller's sea eagles are planned to spawn in cold biomes. They will spawn solitary or in pairs. Their default spawn weight is 5.
 
 ## Gallery
+<img src="https://i.imgur.com/EVMUzZm.png" width=300> <img src="https://i.imgur.com/dhLuJPs.png" width=300> <img src="https://i.imgur.com/eDWwUnC.png" width=300>
