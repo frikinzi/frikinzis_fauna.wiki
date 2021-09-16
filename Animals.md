@@ -24,7 +24,7 @@
 
 * Red Kite
 
-* [Steller's Sea Eagle](https://github.com/frikinzi/creatures_mod/wiki/Stellers-Sea-Eagle)
+* [Steller's Sea Eagle](https://github.com/frikinzi/creatures_mod/wiki/Steller's-Sea-Eagle)
 
 ## Water Creatures
 * Koi
