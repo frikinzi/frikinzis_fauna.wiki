@@ -1,6 +1,6 @@
 # Animals
 ## Avians
-* Lovebird
+* [Lovebird](https://github.com/frikinzi/creatures_mod/wiki/Lovebird)
 
 * Lorikeet
 
@@ -8,7 +8,7 @@
 
 * Spoonbill
 
-* Dove/Pigeon
+* [Dove/Pigeon](https://github.com/frikinzi/creatures_mod/wiki/Dove)
 
 * Mandarin Duck
 
@@ -16,7 +16,7 @@
 
 * Raven
 
-* Fairywren
+* [Fairywren](https://github.com/frikinzi/creatures_mod/wiki/Fairywren)
 
 * [Golden Eagle](https://github.com/frikinzi/creatures_mod/wiki/Golden-Eagle)
 
@@ -24,7 +24,7 @@
 
 * Red Kite
 
-* Steller's Sea Eagle
+* [Steller's Sea Eagle](https://github.com/frikinzi/creatures_mod/wiki/Stellers-Sea-Eagle)
 
 ## Water Creatures
 * Koi
