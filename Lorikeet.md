@@ -11,7 +11,7 @@
 ## Movement
 Lorikeets fly around randomly and prefer to fly towards trees. They will swim when in water.
 
-##Taming
+## Taming
 Lorikeets can be tamed with seeds at the moment. 
 
 # Spawn
@@ -23,7 +23,7 @@ Lorikeets are planned to drop 1-2 <img src="https://i.imgur.com/s0eLgph.png" wid
 # Variants
 <img src="https://i.imgur.com/EKM8qJj.png" width=500>
 
-#Trivia
+# Trivia
 
 
 # Gallery
