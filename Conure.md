@@ -9,7 +9,7 @@
 
 # Behavior
 ## Movement
-Lorikeets fly around randomly and prefer to fly towards trees. They will swim when in water.
+Conures fly around randomly and prefer to fly towards trees. They will swim when in water.
 
 # Spawn
 Conures will spawn in forest and lush biomes in flocks of 3-5.
