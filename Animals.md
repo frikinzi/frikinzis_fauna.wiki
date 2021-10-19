@@ -2,7 +2,7 @@
 ## Avians
 * [Lovebird](https://github.com/frikinzi/creatures_mod/wiki/Lovebird)
 
-* Lorikeet
+* [Lorikeet](https://github.com/frikinzi/creatures_mod/wiki/Lorikeet)
 
 * Conure
 
@@ -12,7 +12,7 @@
 
 * Mandarin Duck
 
-* Kakapo
+* [Kakapo](https://github.com/frikinzi/creatures_mod/wiki/Kakapo)
 
 * Raven
 
@@ -27,7 +27,7 @@
 * [Steller's Sea Eagle](https://github.com/frikinzi/creatures_mod/wiki/Steller's-Sea-Eagle)
 
 ## Water Creatures
-* Koi
+* [Koi](https://github.com/frikinzi/creatures_mod/wiki/Koi)
 
 * Dottyback
 
@@ -41,6 +41,6 @@
 
 * Arowana
 
-* Ghost Crab
+* [Ghost Crab](https://github.com/frikinzi/creatures_mod/wiki/Ghost-Crab)
 
 
