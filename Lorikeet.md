@@ -12,7 +12,7 @@
 Lorikeets fly around randomly and prefer to fly towards trees. They will swim when in water.
 
 ## Taming
-Lorikeets can be tamed with seeds at the moment. 
+Lorikeets can be tamed with seeds at the moment. In 1.1, they will be tamed with nectar.
 
 # Spawn
 Lorikeets will spawn in forest and lush biomes in groups of 2-5.
