@@ -4,6 +4,8 @@
 | <img src="https://i.imgur.com/N08sHod.png" width = 200> |
 | **Animal Stats** |
 | **Health:** <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><br>**Drops:** 1 <img src="https://i.imgur.com/CsJQvPQ.png" width=20> | 
+|**Internal Name:**|
+|guppy|
 
 **Guppies** are a popular aquarium freshwater fish.
 
