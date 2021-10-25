@@ -3,7 +3,7 @@
 | ------------- |
 | <img src="https://i.imgur.com/Vv7HJM3.png" width = 200> |
 | **Animal Stats** |
-| **Health:** <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><br>**Drops:** 1 <img src="https://i.imgur.com/3dHZolu.png" width=20> | 
+| **Health:** <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><br>**Drops:** 1 <img src="https://i.imgur.com/3dHZolu.png" width=20> or 1 <img src='https://i.imgur.com/boHD8d5.png' width = 20> (on fire) | 
 |**Internal Name:**|
 |shrimp|
 
