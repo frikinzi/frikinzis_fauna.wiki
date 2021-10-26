@@ -21,16 +21,16 @@ Shrimp are planned to drop 1 <img src="https://i.imgur.com/CsJQvPQ.png" width=20
 
 # Variants
 
-| No.| Species/type | Image |
-| ------------- | ------------- | ------------- |
-| 1 | Red Rili | <img src='https://i.imgur.com/EGiKKoR.png' width=100> |
-| 2 | Red | <img src='https://i.imgur.com/Vv7HJM3.png' width=100> |
-| 3 | Blue | <img src='https://i.imgur.com/dLo5MDx.png' width=100> |
-| 4 | Wild-type | <img src='https://i.imgur.com/2oqNf2C.png' width=100> |
-| 5 | Yellow | <img src='https://i.imgur.com/WTUE2hv.png' width=100> |
-| 6 | Green | <img src='https://i.imgur.com/FK7oCTg.png' width=100> |
-| 7 | Black | <img src='https://i.imgur.com/ifho0rx.png' width=100> |
-| 8 | White | <img src='https://i.imgur.com/JmI1103.png' width=100> |
+| No.| Species/type | Spawn Chance | Image |
+| ------------- | ------------- | ------------- | ------------- |
+| 1 | Red Rili | 1.4% | <img src='https://i.imgur.com/EGiKKoR.png' width=100> |
+| 2 | Red | 1.4% | <img src='https://i.imgur.com/Vv7HJM3.png' width=100> |
+| 3 | Blue | 1.4% | <img src='https://i.imgur.com/dLo5MDx.png' width=100> |
+| 4 | Wild-type | 90% | <img src='https://i.imgur.com/2oqNf2C.png' width=100> |
+| 5 | Yellow | 1.4% | <img src='https://i.imgur.com/WTUE2hv.png' width=100> |
+| 6 | Green | 1.4% | <img src='https://i.imgur.com/FK7oCTg.png' width=100> |
+| 7 | Black | 1.4% | <img src='https://i.imgur.com/ifho0rx.png' width=100> |
+| 8 | White | 1.4% | <img src='https://i.imgur.com/JmI1103.png' width=100> |
 
 # Gallery
 
