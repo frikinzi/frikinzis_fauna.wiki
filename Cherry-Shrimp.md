@@ -17,7 +17,7 @@ Shrimp move around in water randomly. If on land, they will not move and will ev
 Shrimp are planned to spawn in rivers and swamps and lakes in forests with a weight of 20 and in groups of 4-10.
 
 # Drops
-Shrimp are planned to drop 1 <img src="https://i.imgur.com/CsJQvPQ.png" width=20> (guppy tail). 
+Shrimp are planned to drop 1 <img src="https://i.imgur.com/3dHZolu.png" width=20> or 1 <img src='https://i.imgur.com/boHD8d5.png' width = 20> when on fire. 
 
 # Variants
 
