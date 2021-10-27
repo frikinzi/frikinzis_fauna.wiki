@@ -9,18 +9,18 @@
 
 **Conures** are colorful parrots found in a variety of habitats. 
 
-# Behavior
-## Movement
+## Behavior
+### Movement
 Conures fly around randomly and prefer to fly towards trees. They will swim when in water.
 
-# Spawn
+## Spawn
 Conures will spawn in forest and lush biomes in flocks of 3-5. There is a 1% chance that the spawned variant will be a golden conure, a 54% chance that it will be a green-cheeked conure and a 45% chance that it will be a sun conure.
 
-# Taming
+## Taming
 Conures can be tamed with seeds. 
 
-# Variants
+## Variants
 <img src="https://i.imgur.com/yzDR1tk.png" width=500>
 
-# Gallery
+## Gallery
 
