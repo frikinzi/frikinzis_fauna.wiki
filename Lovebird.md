@@ -3,7 +3,7 @@
 | ------------- |
 | <img src="https://i.imgur.com/0TFAMo2.png" width = 200> |
 | **Animal Stats** |
-| **Health:** <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><br> **Attack Damage:** <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><br>**Drops:** 1-2 <img src="https://i.imgur.com/s0eLgph.png" width=20>, 1 <img src='https://i.imgur.com/St9uZv8.png' width=20> | 
+| **Health:** <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><br> **Attack Damage:** <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><br>**Drops:** 1-2 <img src="https://i.imgur.com/s0eLgph.png" width=20>, 1 <img src='https://i.imgur.com/St9uZv8.png' width=20> or <img src="https://i.imgur.com/nn5PQ9N.png" width=20> (on fire) | 
 
 **Lovebirds** are colorful parrots native to Africa. They are aggressive but make loving pets when treated right. 
 
@@ -17,8 +17,22 @@ Eluding to their aggressive nature in real-life, lovebirds will attack other bir
 ## Taming
 Lovebirds can be tamed using wheat seeds, melon seeds or beetroot seeds. They will follow the player and sit when commanded to. They will not sleep when following the player.
 
+# Spawning
+Lovebirds (wild-type variants) can spawn in savannah biomes with a spawn rate of 25 and in groups of 2-6.
+
+# Breeding
+Lovebirds can be bred using wheat seeds, pumpkin seeds or beetroot seeds. A female can only have offspring with a male lovebird. If a Fischer's lovebird is being bred, there is a 1/10 chance of the offspring being lutino. If a masked lovebird is being bred, there is a 1/10 chance of the offspring being a blue-masked lovebird.
+
 # Variants
-<img src="https://i.imgur.com/9yJrLo9.png" width=500>
+| No.| Species/type | Breed-only? | Image |
+| ------------- | ------------- | ------------- | ------------- |
+| 1 | Fishcer's Lovebird | No | <img src='https://i.imgur.com/cCIqEpn.png' width=100> |
+| 2 | Fischer's Lovebird (Lutino) | Yes | <img src='https://i.imgur.com/Imrs1H4.png' width=100> |
+| 3 | Masked Lovebird | No | <img src='https://i.imgur.com/hgINaNs.png' width=100> |
+| 4 | Masked Lovebird (Blue) | Yes | <img src='https://i.imgur.com/zu3cklK.png' width=100> |
+| 5 | Peach-Faced Lovebird | No | <img src='https://i.imgur.com/nGlT7uG.png' width=100> |
+| 6 | Madagascan Lovebird ♂ | No | <img src='https://i.imgur.com/zEc1iHA.png' width=100> |
+| 6 | Madagascan Lovebird ♀ | No | <img src='https://i.imgur.com/wQbrrLF.png' width=100> |
 
 # Gallery
 
