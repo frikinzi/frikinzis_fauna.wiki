@@ -12,10 +12,13 @@
 Ghost crabs wander randomly and sometimes enter the water. They will not drown nor attempt to swim up when in water. They will flee from the player when in survival mode.
 
 # Spawn
-Ghost crabs will spawn in beach biomes on sand blocks in groups of 2-5.
+Ghost crabs spawn in beach biomes on sand blocks in groups of 2-5.
+
+# Breeding
+Ghost crabs can be bred with dead bushes.
 
 # Drops
-Ghost crabs are planned to drop 1-2 <img src="https://i.imgur.com/RgiEzlZ.png" width=20> (crab pincers). 
+Ghost crabs drop 1-2 <img src="https://i.imgur.com/RgiEzlZ.png" width=20> (crab pincers). 
 
 # Variants
 <img src="https://i.imgur.com/wUaJm4L.png" width=500>
