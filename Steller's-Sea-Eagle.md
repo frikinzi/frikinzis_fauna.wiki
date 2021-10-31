@@ -12,7 +12,7 @@
 Steller's sea eagles fly around randomly, preferring to fly towards tree tops. They will swim when in water. 
 
 ### Hunting
-Untamed Steller's sea eagles are hostile towards squids. Their movement speed increases drastically when aggro'ed, and upon contact with their target they will throw their prey into the air. They can only throw mobs that have less max health than them into the air. After killing prey, they will not hunt until a cool down time has passed. 
+Untamed Steller's sea eagles are hostile towards squids. Their movement speed increases drastically when aggro'ed, and upon contact with their target they will throw their prey into the air. They can only throw mobs that have less max health than them into the air. 
 
 Steller's sea eagles will attack anything that damages them, including players. 
 
