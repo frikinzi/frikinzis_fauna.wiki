@@ -23,4 +23,4 @@ Red kites can be tamed with raw rabbit and small bird meat. Tamed red kites no l
 Red kites spawn in forests, swamps and mesa biomes. They will spawn solitary. Their default spawn weight is 5.
 
 ## Gallery
-<img src="https://i.imgur.com/g1DZLTL.png" width=300>
+<img src="https://i.imgur.com/g1DZLTL.png" width=300><img src='https://i.imgur.com/T7FC68s.png' width=300>
