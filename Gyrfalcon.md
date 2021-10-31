@@ -23,3 +23,4 @@ Gyrfalcons can be tamed with raw rabbit and small bird meat. Tamed gyrfalcons no
 Gyrfalcons spawn in cold biomes. They will spawn solitary or in pairs. Their default spawn weight is 5.
 
 ## Gallery
+<img src='https://i.imgur.com/jO2zbOs.png' width=300>
