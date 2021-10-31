@@ -7,15 +7,18 @@
 
 **Fairywrens** are passerine birds native to Australia. The males are known for their bright plumage when in breeding season.
 
-# Behavior
-## Movement
+## Behavior
+### Movement
 Fairywrens fly randomly and prefer to fly towards tree tops. They will swim when in contact with water. Being diurnal, they sleep at night.
 
-## Taming
-Fairywrens can be tamed using wheat seeds, melon seeds or beetroot seeds. They will follow the player and sit when commanded to. They will not sleep when following the player.
+### Breeding
+Fairywrens can be bred using wheat seeds, melon seeds or beetroot seeds. Baby fairywrens will follow their parents.
 
-# Variants
+## Spawning
+Fairywrens spawn in forests in groups of 3-6.
+
+## Variants
 <img src="https://i.imgur.com/2FJXy4V.png" width=500>
 
-# Gallery
+## Gallery
 
