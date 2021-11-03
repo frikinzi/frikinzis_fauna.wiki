@@ -14,7 +14,7 @@
 Fire gobies move around in water randomly. If on land, they will not move and will eventually die.
 
 ## Spawn
-Fire gobies spawn in rivers and swamps with a weight of 20 and in groups of 1.
+Fire gobies spawn in oceans with a weight of 20 and in groups of 1.
 
 ## Gallery
 
