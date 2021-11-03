@@ -26,7 +26,7 @@
 
 * [Steller's Sea Eagle](https://github.com/frikinzi/creatures_mod/wiki/Steller's-Sea-Eagle)
 
-* Wild Duck
+* [Wild Duck](https://github.com/frikinzi/creatures_mod/wiki/Wild-Duck)
 
 * [African Pygmy Falcon](https://github.com/frikinzi/creatures_mod/wiki/African-Pygmy-Falcon)
 
@@ -63,8 +63,8 @@
 
 * [Blue Tang](https://github.com/frikinzi/creatures_mod/wiki/Blue-Tang)
 
-* Flame Angelfish
+* [Flame Angelfish](https://github.com/frikinzi/creatures_mod/wiki/Flame-Angelfish)
 
-* Trout
+* [Trout](https://github.com/frikinzi/creatures_mod/wiki/Trout)
 
 
