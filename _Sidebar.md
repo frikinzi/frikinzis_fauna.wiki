@@ -38,6 +38,7 @@
 * [Steller's Sea Eagle](https://github.com/frikinzi/creatures_mod/wiki/Steller's-Sea-Eagle)
 * [Swallow](https://github.com/frikinzi/creatures_mod/wiki/Swallow)
 * [Trout](https://github.com/frikinzi/creatures_mod/wiki/Trout)
+* [Wild Duck](https://github.com/frikinzi/creatures_mod/wiki/Wild-Duck)
 
 </details>
 
