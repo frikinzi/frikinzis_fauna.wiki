@@ -1,4 +1,6 @@
 # Animals
+<img src='https://i.imgur.com/1wqFUJy.png' width=500>
+
 ## Avians
 * [Lovebird](https://github.com/frikinzi/creatures_mod/wiki/Lovebird)
 
