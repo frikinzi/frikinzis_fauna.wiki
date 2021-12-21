@@ -23,7 +23,9 @@
 * [Goldfish](https://github.com/frikinzi/creatures_mod/wiki/Goldfish)
 * [Gourami](https://github.com/frikinzi/creatures_mod/wiki/Gourami)
 * [Guppy](https://github.com/frikinzi/creatures_mod/wiki/Guppy)
+* [Fiddler Crab](https://github.com/frikinzi/creatures_mod/wiki/Fiddler-Crab)
 * [Gyrfalcon](https://github.com/frikinzi/creatures_mod/wiki/Gyrfalcon)
+* [Ibis](https://github.com/frikinzi/creatures_mod/wiki/Ibis)
 * [Kakapo](https://github.com/frikinzi/creatures_mod/wiki/Kakapo)
 * [Koi](https://github.com/frikinzi/creatures_mod/wiki/Koi)
 * [Lorikeet](https://github.com/frikinzi/creatures_mod/wiki/Lorikeet)
@@ -32,6 +34,7 @@
 * [Pike](https://github.com/frikinzi/creatures_mod/wiki/Pike)
 * [Pygmy Goose](https://github.com/frikinzi/creatures_mod/wiki/Pygmy-Goose)
 * [Raven](https://github.com/frikinzi/creatures_mod/wiki/Raven)
+* [Red Snapper](https://github.com/frikinzi/creatures_mod/wiki/Red-Snapper)
 * [Roller Bird](https://github.com/frikinzi/creatures_mod/wiki/Roller-Bird)
 * [Red Kite](https://github.com/frikinzi/creatures_mod/wiki/Red-Kite)
 * [Spoonbill](https://github.com/frikinzi/creatures_mod/wiki/Spoonbill)
@@ -39,6 +42,7 @@
 * [Swallow](https://github.com/frikinzi/creatures_mod/wiki/Swallow)
 * [Trout](https://github.com/frikinzi/creatures_mod/wiki/Trout)
 * [Wild Duck](https://github.com/frikinzi/creatures_mod/wiki/Wild-Duck)
+* [Wood Duck](https://github.com/frikinzi/creatures_mod/wiki/Wood-Duck)
 
 </details>
 
