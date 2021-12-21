@@ -21,7 +21,7 @@ Fiddler crabs can be bred with dead bushes.
 Fiddler crabs drop 1-2 <img src="https://i.imgur.com/RgiEzlZ.png" width=20> (crab pincers). 
 
 # Variants
-<img src="https://i.ibb.co/89gghvD/Screen-Shot-2021-12-21-at-12-09-22-AM.png" width=500>
+<img src="https://live.staticflickr.com/65535/51760920514_2bda14f365_c.jpg" width=500>
 
 # Gallery
 
