@@ -26,7 +26,7 @@ Lovebirds can be bred using wheat seeds, pumpkin seeds or beetroot seeds. A fema
 # Variants
 | No.| Species/type | Breed-only? | Image |
 | ------------- | ------------- | ------------- | ------------- |
-| 1 | Fishcer's Lovebird | No | <img src='https://i.imgur.com/cCIqEpn.png' width=100> |
+| 1 | Fischer's Lovebird | No | <img src='https://i.imgur.com/cCIqEpn.png' width=100> |
 | 2 | Fischer's Lovebird (Lutino) | Yes | <img src='https://i.imgur.com/Imrs1H4.png' width=100> |
 | 3 | Masked Lovebird | No | <img src='https://i.imgur.com/hgINaNs.png' width=100> |
 | 4 | Masked Lovebird (Blue) | Yes | <img src='https://i.imgur.com/zu3cklK.png' width=100> |
