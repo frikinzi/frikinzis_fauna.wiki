@@ -2,6 +2,8 @@
 
 # Wiki Navigation
 
+◘ [**Home**](https://github.com/frikinzi/frikinzis_fauna/wiki)
+
 ◘ [**Animals**](https://github.com/frikinzi/creatures_mod/wiki/Animals)
 <details>
   <summary>List of Animals</summary>
