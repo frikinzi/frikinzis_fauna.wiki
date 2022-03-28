@@ -1,7 +1,7 @@
 # Mandarin Duck
 | **Mandarin Duck**  |
 | ------------- |
-| <img src="https://i.imgur.com/MkKrBws.png" width = 200> |
+| <img src="https://i.imgur.com/rfpj4Ze.png" width = 200> |
 | **Animal Stats** |
 | **Health:** <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><br>**Drops:** 1-2 <img src="https://i.imgur.com/Atkuxoo.png" width=20>, 1 <img src='https://i.imgur.com/St9uZv8.png' width=20> or <img src="https://i.imgur.com/nn5PQ9N.png" width=20> (on fire) | 
 
@@ -27,8 +27,8 @@ The above command will spawn a male mandarin duck. To spawn a female, use Varian
 
 | No.| Sex | Image |
 | ------------- | ------------- | ------------- |
-| 1 | ♂ | <img src='https://i.imgur.com/MkKrBws.png' width=100> |
-| 1 | ♀ | <img src='https://i.imgur.com/LnUInp7.png' width=100> |
+| 1 | ♂ | <img src='https://i.imgur.com/rfpj4Ze.png' width=100> |
+| 1 | ♀ | <img src='https://i.imgur.com/AMZ4qoD.png' width=100> |
 | 1 | Any | <img src='https://i.imgur.com/6zpnSbU.png' width=100> |
 
 
