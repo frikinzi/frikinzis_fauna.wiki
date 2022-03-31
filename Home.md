@@ -3,4 +3,4 @@ Welcome to Frikinzi's Fauna wiki! Here, you will find information on each animal
 **Download**: https://www.curseforge.com/minecraft/mc-mods/creatures/files
 
 
-![](https://i.imgur.com/WHhzvwP.png)
+![](https://i.imgur.com/9GFWAVJ.png)
