@@ -5,11 +5,11 @@
 | **Animal Stats** |
 | **Health:** <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><br>**Drops:** 1-2 <img src="https://i.imgur.com/Atkuxoo.png" width=20>, 1 <img src='https://i.imgur.com/St9uZv8.png' width=20> | 
 
-**Peafowl** are a genus of ducks that are found in Africa, Asia and Australia.
+**Peafowl** refers to a group of birds closely related to pheasants with extravagant plumage.
 
 # Behavior
 ## Movement
-Peafowl will wander around and prefer to walk towards water. They will swim when in water. Being diurnal, they sleep at night. A male will display when in presence of a female.
+Peafowl will wander around and avoid water. They will swim when in water. Being diurnal, they sleep at night. A male will display when in presence of a female.
 
 ## Breeding
 Peafowl can be bred with seeds.
