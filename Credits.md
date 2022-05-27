@@ -24,4 +24,9 @@ https://xeno-canto.org/ - for bird sounds
 
 https://ebird.org/ - for inspiration and reference images
 
+# Software Used
+**[Blockbench](https://www.blockbench.net/)** - Used for modeling and texturing
+
+**[IntelliJ IDEA](https://www.jetbrains.com/idea/)** - Used for coding
+
 In general, thanks to discord members for suggestions and for all the support!
