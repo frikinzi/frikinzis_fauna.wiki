@@ -17,6 +17,8 @@ Although I have mostly worked on the mod on my own, I wouldn't have gone this fa
 
 **B3ugaz** - Spanish translation
 
+**Frikinzi** - Simplified and traditional Chinese translation
+
 # Some Helpful Websites I used
 https://xeno-canto.org/ - for bird sounds
 
