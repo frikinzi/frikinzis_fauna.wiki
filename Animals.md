@@ -1,5 +1,5 @@
 # Animals
-<img src='https://i.imgur.com/1wqFUJy.png' width=500>
+<img src='https://user-images.githubusercontent.com/86448602/174813293-82cc8768-82e9-43f0-8a38-62472f839d32.png' width=500>
 
 ## Avians
 * [Lovebird](https://github.com/frikinzi/creatures_mod/wiki/Lovebird)
@@ -42,6 +42,24 @@
 
 * [Swallow](https://github.com/frikinzi/creatures_mod/wiki/Swallow)
 
+* [Ibis](https://github.com/frikinzi/creatures_mod/wiki/Ibis)
+
+* [Wood Duck](https://github.com/frikinzi/creatures_mod/wiki/Wood-Duck)
+
+* [Peafowl](https://github.com/frikinzi/creatures_mod/wiki/Peafowl)
+
+* [Sparrow](https://github.com/frikinzi/creatures_mod/wiki/Sparrow)
+
+* [Bushtit](https://github.com/frikinzi/creatures_mod/wiki/Bushtit)
+
+* [Laughingthrush](https://github.com/frikinzi/creatures_mod/wiki/Laughingthrush)
+
+* [Eagle Owl](https://github.com/frikinzi/creatures_mod/wiki/Eagle-Owl)
+
+* [Robin](https://github.com/frikinzi/creatures_mod/wiki/Robin)
+
+* [Magpie](https://github.com/frikinzi/creatures_mod/wiki/Magpie)
+
 ## Water Creatures
 * [Koi](https://github.com/frikinzi/creatures_mod/wiki/Koi)
 
@@ -68,5 +86,9 @@
 * [Flame Angelfish](https://github.com/frikinzi/creatures_mod/wiki/Flame-Angelfish)
 
 * [Trout](https://github.com/frikinzi/creatures_mod/wiki/Trout)
+
+* [Fiddler Crab](https://github.com/frikinzi/creatures_mod/wiki/Fiddler-Crab)
+
+* [Red Snapper](https://github.com/frikinzi/creatures_mod/wiki/Red-Snapper)
 
 
