@@ -57,6 +57,8 @@
 
 ◘ **[Configuration](https://github.com/frikinzi/creatures_mod/wiki/Configuration)**
 
+◘ **[Breeding Mechanics](https://github.com/frikinzi/creatures_mod/wiki/Breeding)**
+
 ◘ **[Items and Recipes](https://github.com/frikinzi/creatures_mod/wiki/Items)**
 
 ◘ **[Credits](https://github.com/frikinzi/frikinzis_fauna/wiki/Credits)**
