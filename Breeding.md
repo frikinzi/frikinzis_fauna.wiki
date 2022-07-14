@@ -1,0 +1,12 @@
+The **breeding mechanics** have been overhauled as of the 1.4.0 update.
+
+To breed two birds, one must find a male and a female. Some birds have sexual dimorphism - that is, one can tell if a bird is male or female based on appearance (in many instances, the male is more colorful), but others cannot be distinguished so easily. To determine the sex of a bird, use Frikinzi's Guide on a bird. The guide will also tell you what food they prefer (although there are more options than shown on the guide).
+
+<img src="https://imgur.com/IZ9imYk" width = 200>
+
+After a male and female are found, feed them with the appropriate food and they should mate, laying a number of eggs determined by their **clutch size** (can be configured for each species). Each egg will hatch in 5-10 minutes, and a hatching animation will display when there are less than 500 ticks (25 seconds) left. To view the status of an egg, use Frikinzi's Guide on it.
+
+The player can pick up an egg with an empty hand (by right clicking, not hitting). However, be aware that this resets the hatch time (logging off and logging back in also resets hatch time). Beware that any damage will kill an egg.
+
+An egg may or may not hatch, which is determined by an individual species's **hatch chance** (again, can be configured). If the egg breaks and nothing hatched, you must breed the parents again for another chance. If a baby bird hatched, congratulations! Just keep the baby bird safe from skuas, which attack all baby animals.
+
