@@ -9,7 +9,7 @@
 
 ## Behavior
 ### Movement
-Kingfishers fly around randomly, preferring to go towards water. They are fast swimmers. Ducklings will follow a nearby adult goose. Being diurnal, they sleep at night. They hunt guppies, gouramis and salmon.
+Kingfishers fly around randomly, preferring to go towards water. They are fast swimmers. Baby kingfishers will follow a nearby adult. Being diurnal, they sleep at night. They hunt guppies, gouramis, koi and salmon.
 
 ### Breeding
 Kingfishers can be bred with fish. A male and a female must be fed for breeding to occur.
