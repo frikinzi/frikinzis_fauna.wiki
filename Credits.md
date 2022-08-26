@@ -8,9 +8,21 @@ Although I have mostly worked on the mod on my own, I wouldn't have gone this fa
 
 **fisk** - helped with the Peafowl model and gave helpful advice about animating it. Also the main artist of ZAWA.
 
+
+# Beta Testers
 **Cloud Owl** - helped intensively with testing when the game's gui bugged out.
 
 **Brisingr Aerowing** - helped intensively with testing when the game's gui bugged out.
+
+**LuzimBR**
+
+**Platinum**
+
+**Shoresy**
+
+**Arty**
+
+**chiiise_burger**
 
 # Translators
 **Sophia** - Portuguese translation
