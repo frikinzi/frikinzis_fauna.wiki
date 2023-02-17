@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/422C7Vx.png' width=100>
+<img src='https://i.imgur.com/HoQtzJl.png' width=100>
 
 # Wiki Navigation
 
