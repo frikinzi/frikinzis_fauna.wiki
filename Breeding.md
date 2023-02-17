@@ -1,6 +1,6 @@
-The **breeding mechanics** have been overhauled as of the 1.4.0 update.
+The **breeding mechanics** have been overhauled as of the 1.4.0 update in Minecraft version 1.16.5.
 
-To breed two birds, one must find a male and a female. Some birds have sexual dimorphism - that is, one can tell if a bird is male or female based on appearance (in many instances, the male is more colorful), but others cannot be distinguished so easily. To determine the sex of a bird, use Frikinzi's Guide on a bird. The guide will also tell you what food they prefer (although there are more options than shown on the guide).
+To breed two birds, one must find a male and a female. Some birds have sexual dimorphism - that is, one can distinguish sexes based on appearance (in many instances, the male is more colorful), but others cannot be distinguished so easily. To determine the sex of a bird, use the Frikinzi's Guide item on a bird. The guide will also tell you what food they prefer (although there are more options than shown on the guide).
 
 <img src="https://imgur.com/IZ9imYk.png" width = 400>
 
