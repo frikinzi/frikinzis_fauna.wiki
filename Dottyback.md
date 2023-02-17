@@ -9,7 +9,7 @@
 
 ## Behavior
 ### Movement
-Dottybacks move around in water randomly. If on land, they will not move and will eventually die.
+Dottybacks move around in water randomly. If on land, they will not move and will eventually die. They tend to swim in swarms.
 
 ## Spawn
 Dottybacks spawn in oceans with a weight of 20 and in groups of 2-5.
