@@ -12,10 +12,10 @@
 Pygmy geese will wander around and prefer to walk towards water. They will swim when in water. Being diurnal, they sleep at night.
 
 ## Breeding
-Pygmy geese can be bred with seeds.
+Pygmy geese can be bred with seeds. Distinguishing a male and a female isn't too difficult as they are sexually dimorphic. By default settings, they lay 1-8 eggs, and each egg has a 20% chance of hatching. 
 
 # Spawn
-Pygmy geese will spawn in river and swamp biomes in groups of 1-2.
+Pygmy geese will spawn in river and swamp biomes in groups of 1-2. Their default spawn weight is 25.
 
 # Drops
 Pygmy geese drop 1-2 <img src="https://i.imgur.com/Atkuxoo.png" width=20> and 1 <img src='https://i.imgur.com/St9uZv8.png' width=20>.
