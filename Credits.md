@@ -14,15 +14,15 @@ Although I have mostly worked on the mod on my own, I wouldn't have gone this fa
 
 **Brisingr Aerowing** - helped intensively with testing when the game's gui bugged out.
 
-**LuzimBR**
+**LuzimBR** - 1.4.0 tester
 
-**Platinum**
+**Platinum** - 1.4.0 tester
 
-**Shoresy**
+**Shoresy** - 1.4.0 tester
 
-**Arty**
+**Arty** - 1.4.0 tester
 
-**chiiise_burger**
+**chiiise_burger** - 1.4.0 tester
 
 # Translators
 **Sophia** - Portuguese translation
