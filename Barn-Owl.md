@@ -19,6 +19,11 @@ Barn owls will attack anything that damages them, including players.
 ### Taming
 Barn owls can be tamed with raw rabbit and small bird meat. Tamed barn owls no longer attack other animals without the owner's command and will follow their owner. They will sit when right clicked, and attack anything the owner attacks.
 
+(1.16) By right clicking with a stick, a barn owl can be made to either wander or follow its owner.
+
+## Breeding
+Barn owls can be bred with raw rabbit, chicken, rotten flesh, or small bird meat. They lay 1-7 eggs, and each egg has a 30% chance of hatching.
+
 ## Spawning
 Barn owls spawn in forests, swamps and mesa biomes. They will spawn solitary. Their default spawn weight is 5.
 
