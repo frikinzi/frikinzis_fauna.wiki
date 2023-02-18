@@ -11,14 +11,19 @@
 ### Movement
 Pygmy falcons fly around randomly, preferring to fly towards tree tops. They will swim when in water. Being diurnal, will sleep at night.
 
-### Attacking
-Pygmy falcons will attack anything that damages them, including players. 
+### Aggression
+Pygmy falcons will attack anything that damages them, including players. They will also attack rabbits, fairywrens and sparrows. 
 
 ### Taming
 Pygmy falcons can be tamed with raw rabbit, porkchop or chicken. They will follow their owner after being tamed. They will sit when right clicked, and attack anything the owner attacks.
 
+By right-clicking with a stick, a pygmy falcon can be toggled to wander or follow its owner. 
+
 ## Spawning
 Pygmy falcons will spawn in dry biomes, such as deserts. They have a spawn weight of 5 and spawn in groups of 1-2. 
+
+## Breeding
+Pygmy falcons can be bred with raw chicken, raw rabbit, rotten flesh, or small bird meat. They lay 1-4 eggs, and each egg has a 30% chance of hatching. 
 
 ## Variants
 <img src='https://i.imgur.com/15vOb2C.png' width=100><br>
