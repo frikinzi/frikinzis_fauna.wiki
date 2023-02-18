@@ -15,7 +15,7 @@ Pygmy falcons fly around randomly, preferring to fly towards tree tops. They wil
 Pygmy falcons will attack anything that damages them, including players. They will also attack rabbits, fairywrens and sparrows. 
 
 ### Taming
-Pygmy falcons can be tamed with raw rabbit, porkchop or chicken. They will follow their owner after being tamed. They will sit when right clicked, and attack anything the owner attacks.
+Pygmy falcons can be tamed with raw chicken, raw rabbit, rotten flesh, or small bird meat. They will follow their owner after being tamed. They will sit when right clicked, and attack anything the owner attacks.
 
 By right-clicking with a stick, a pygmy falcon can be toggled to wander or follow its owner. 
 
