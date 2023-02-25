@@ -12,7 +12,7 @@
 Chickadees fly randomly and prefer to fly towards tree tops. They will swim when in contact with water. Being diurnal, they sleep at night.
 
 ### Breeding
-Chickadees can be bred using wheat seeds, melon seeds or beetroot seeds. Baby chickadees will follow their parents.
+Chickadees can be bred using wheat seeds, melon seeds or beetroot seeds. Baby chickadees will follow their parents. Females lay 1-6 eggs, and each egg has a 30% chance of hatching.
 
 ## Spawning
 Chickadees spawn in forests in groups of 2-3.
