@@ -8,7 +8,7 @@ Note: If you use a stick on a tamed animal, it will stop following and start wan
 ## Overview
 Most of the mod's animals are either birds or fish, with some other invertebrates (i.e. crabs). 
 
-Most birds are able to fly, with some exceptions. All birds have a sleep schedule where they will sleep at night/day depending on whether they are diurnal or not. They all spawn naturally in the world, and are found in a variety of biomes. Birds do not take fall damage.
+Most birds are able to fly, with some exceptions. All birds have a sleep schedule where they will sleep at night/day depending on whether they are diurnal or not. They all spawn naturally in the world, and are found in a variety of biomes. Birds do not take fall damage. All birds lay eggs, and baby birds cannot fly.
 
 All fish can be picked up with a bucket. As aquatic creatures, they have their unique swimming AI and will die on land. 
 
