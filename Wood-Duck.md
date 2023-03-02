@@ -21,7 +21,7 @@ Wood ducks spawn in river and swamp biomes. Their default spawn weight is 25, an
 ```
 /summon creatures:woodduck ~ ~ ~ {Gender:0}
 ```
-The above command will spawn a female mandarin duck. To spawn a female, use Gender:1. To spawn a duckling, add the argument Age:-12000.
+The above command will spawn a female mandarin duck. To spawn a male, use Gender:1. To spawn a duckling, add the argument Age:-12000.
 
 ## Variants
 
