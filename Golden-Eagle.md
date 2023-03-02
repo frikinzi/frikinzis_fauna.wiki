@@ -17,7 +17,9 @@ Untamed golden eagles are hostile towards other animals. Their movement speed in
 Golden eagles will attack anything that damages them, including players. 
 
 ### Taming
-Golden eagles can be tamed with raw rabbit, rotten flesh, small bird meat, or chicken. Tamed golden eagles no longer attack other animals without the owner's command and will follow their owner. They will sit when right clicked, and attack anything the owner attacks.
+Golden eagles can be tamed with raw rabbit, rotten flesh, small bird meat, or chicken. Tamed golden eagles no longer attack other animals without the owner's command and will follow their owner. They will sit when right clicked, and attack anything the owner attacks. 
+
+(1.16) They can also be made to wander/follow by using a stick on them.
 
 ## Breeding
 Golden eagles display sexual dimorphism, with females being much larger than males. Golden eagles can be bred with chicken, rabbit, rotten flesh or small bird meat. They lay 1-3 eggs per clutch, and each egg has a 40% chance to hatch, making them somewhat difficult to breed. 
