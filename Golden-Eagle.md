@@ -17,10 +17,13 @@ Untamed golden eagles are hostile towards other animals. Their movement speed in
 Golden eagles will attack anything that damages them, including players. 
 
 ### Taming
-Golden eagles can be tamed with raw rabbit, porkchop or chicken. Tamed golden eagles no longer attack other animals without the owner's command and will follow their owner. They will sit when right clicked, and attack anything the owner attacks.
+Golden eagles can be tamed with raw rabbit, rotten flesh, small bird meat, or chicken. Tamed golden eagles no longer attack other animals without the owner's command and will follow their owner. They will sit when right clicked, and attack anything the owner attacks.
+
+## Breeding
+Golden eagles display sexual dimorphism, with females being much larger than males. Golden eagles can be bred with chicken, rabbit, rotten flesh or small bird meat. They lay 1-3 eggs per clutch, and each egg has a 40% chance to hatch, making them somewhat difficult to breed. 
 
 ## Spawning
-Because of their versatile nature, golden eagles are planned to spawn in a variety types of biomes, including plains, forests, mountains, sandy biomes and wastelands. They will spawn solitary or in pairs. Their default spawn weight is 8.
+Because of their versatile nature, golden eagles spawn in a variety types of biomes, including plains, forests, mountains, sandy biomes and wastelands. They will spawn solitary or in pairs. Their default spawn weight is 5.
 
 ## Gallery
 <img src="https://i.imgur.com/WHhzvwP.png" width=300 > <img src="https://i.imgur.com/uLr20Op.png" width=300> <img src="https://i.imgur.com/rQ7Fdsk.png" width=300> <img src="https://i.imgur.com/AFF2OKB.png" width = 200>
