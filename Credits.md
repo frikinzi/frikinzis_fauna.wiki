@@ -13,9 +13,9 @@ Although I have mostly worked on the mod on my own, I wouldn't have gone this fa
 
 
 # Beta Testers
-**Cloud Owl** - helped intensively with testing when the game's gui bugged out.
+**Cloud Owl**
 
-**Brisingr Aerowing** - helped intensively with testing when the game's gui bugged out.
+**Brisingr Aerowing**
 
 **LuzimBR** - 1.4.0 tester
 
@@ -33,6 +33,8 @@ Although I have mostly worked on the mod on my own, I wouldn't have gone this fa
 **B3ugaz** - Spanish translation
 
 **Frikinzi** - Simplified and traditional Chinese translation
+
+**mash1133** - Japanese translation
 
 # Some Helpful Websites I used
 https://xeno-canto.org/ - for bird sounds
