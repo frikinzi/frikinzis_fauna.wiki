@@ -4,7 +4,7 @@ Although I have mostly worked on the mod on my own, I wouldn't have gone this fa
 **Frikinzi** - me, the main artist, modeler and coder. I started modeling in June 2021 because of my frustration at the lack of birds and freshwater fish in Minecraft mods. I was heavily inspired by other animal mods such as Pawprints, ZAWA, better animals plus, etc.
 
 # Artists
-**Kiew** - an artist who has contributed multiple fish and bird models. 
+**Kiew** - a texturer and modeler who has contributed multiple fish and bird models. 
 
 # Helpers
 **P-Plum** - contributed the Ibis model and has general gave helpful advice regarding modeling (especially for the lorikeets). She has also created the animal mod Pawprints.
