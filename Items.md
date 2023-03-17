@@ -35,7 +35,7 @@ Note: any tall flowers will work together <br>
 
 <img src='https://i.imgur.com/vTsq5lT.png' width=200>
 
-### Toy Crafting Recipes
+### Toy Crafting Recipes (upcoming 1.5.0)
 <img src='https://i.imgur.com/WN3NkmI.png' width=200>
 <img src='https://i.imgur.com/6bW7kOM.png' width=200>
 <img src='https://i.imgur.com/m1oyy4C.png' width=200>
