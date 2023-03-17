@@ -34,3 +34,16 @@ Note: any tall flowers will work together <br>
 <img src='https://i.imgur.com/ROadrIE.png' width=200> <br>
 
 <img src='https://i.imgur.com/vTsq5lT.png' width=200>
+
+### Toy Crafting Recipes
+<img src='https://i.imgur.com/WN3NkmI.png' width=200>
+<img src='https://i.imgur.com/6bW7kOM.png' width=200>
+<img src='https://i.imgur.com/m1oyy4C.png' width=200>
+<img src='https://i.imgur.com/Q5YMTlP.png' width=200>
+<img src='https://i.imgur.com/vLcWSS1.png' width=200>
+<img src='https://i.imgur.com/4rM7KTK.png' width=200>
+<img src='https://i.imgur.com/UeyvdLd.png' width=200>
+<img src='https://i.imgur.com/wqow3Rt.png' width=200>
+<img src='https://i.imgur.com/KU36ycO.png' width=200>
+<img src='https://i.imgur.com/5ZbRCTR.png' width=200>
+<img src='https://i.imgur.com/SJt165t.png' width=200>
