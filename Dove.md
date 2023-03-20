@@ -21,7 +21,7 @@ Different variants naturally spawn in different biomes. The fruit doves will spa
 ```
 /summon creatures:dove ~ ~ ~ {Variant:1,Gender:1}
 ```
-The above command will spawn a male jambu fruit dove. The variants and the numbers associated with them are in the next section. To spawn a male dove, use Gender:1, to spawn a female, use Gender:2.
+The above command will spawn a male jambu fruit dove. The variants and the numbers associated with them are in the next section. To spawn a male dove, use Gender:1, to spawn a female, use Gender:0.
 
 ## Variants
 | No.| Species/type | Spawn Biome | Image |
