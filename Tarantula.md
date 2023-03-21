@@ -14,6 +14,9 @@ Tarantulas wander randomly and are able to climb vertical surfaces (although the
 ### Breeding
 Tarantulas can be bred with mealworms, which can be found by breaking either podzol or farmland. One breeding produces 10 baby brown tarantulas. After breeding, the female becomes hostile to the male, usually killing him. 
 
+### Defensive Behavior
+Tarantulas will run away from the Player, but will retaliate and inflict poison if attacked. Old world tarantulas, such as the orange baboon tarantula will display a threat pose if the player manages to get close.
+
 ## Spawning
 Tarantulas spawn in jungles and dry biomes such as deserts. Different species spawn in different biomes, as noted in the variants section.
 
@@ -39,4 +42,4 @@ Tarantulas spawn in jungles and dry biomes such as deserts. Different species sp
 <img src='https://i.imgur.com/JB7D7q0.png' width=50> <img src='https://i.imgur.com/c0t58qb.png' width=50>
 
 ## Gallery
-
+<img src='https://i.imgur.com/l116k0Y.png' width=200>
