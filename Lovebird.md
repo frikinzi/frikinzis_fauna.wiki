@@ -33,6 +33,15 @@ Lovebirds can be bred using wheat seeds, pumpkin seeds or beetroot seeds. A fema
 | 5 | Peach-Faced Lovebird | No | <img src='https://i.imgur.com/nGlT7uG.png' width=100> |
 | 6 | Madagascan Lovebird ♂ | No | <img src='https://i.imgur.com/zEc1iHA.png' width=100> |
 | 6 | Madagascan Lovebird ♀ | No | <img src='https://i.imgur.com/wQbrrLF.png' width=100> |
+| 7 | Black-Winged Lovebird ♀ | No | <img src='https://i.imgur.com/BLudTxJ.png' width=100> |
+| 7 | Black-Winged Lovebird ♂ | No | <img src='https://i.imgur.com/hj6Y7ka.png' width=100> |
+| 8 | Red-Headed Lovebird ♀ | No | <img src='https://i.imgur.com/1rbUGwP.png' width=100> |
+| 8 | Red-Headed Lovebird ♂ | No | <img src='https://i.imgur.com/d0OrtXc.png' width=100> |
+| 9 | Swindern's Lovebird ♂ | No | <img src='https://i.imgur.com/k5A33LM.png' width=100> |
+| 10 | Black-Cheeked Lovebird | No | <img src='https://i.imgur.com/0zhZF0f.png' width=100> |
+| 11 | Lillian's Lovebird | No | <img src='https://i.imgur.com/O5rnJcF.png' width=100> |
+| 12 | Peach-Faced Lovebird (Turquoise) | Yes | <img src='https://i.imgur.com/nJFszc3.png' width=100> |
+| 13 | Peach-Faced Lovebird (Aquamarine) | Yes | <img src='https://i.imgur.com/UYOaQB1.png' width=100> |
 
 # Gallery
 
