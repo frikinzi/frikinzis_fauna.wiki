@@ -27,6 +27,20 @@ Although I have mostly worked on the mod on my own, I wouldn't have gone this fa
 
 **chiiise_burger** - 1.4.0 tester
 
+**Convor One** - 1.5.0 tester
+
+**zim** - 1.5.0 tester
+
+**HelloCrossy67** - 1.5.0 tester
+
+**Convor One** - 1.5.0 tester
+
+**Raila the Wolf** - 1.5.0 tester
+
+**Captain Meg** - 1.5.0 tester
+
+**Dripius Maximus** - 1.5.0 tester
+
 # Translators
 **Sophia** - Portuguese translation
 
