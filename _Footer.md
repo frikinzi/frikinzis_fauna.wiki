@@ -5,6 +5,7 @@
 | Waterfowl | [Ibis](https://github.com/frikinzi/creatures_mod/wiki/Ibis) • [Mandarin Duck](https://github.com/frikinzi/creatures_mod/wiki/Mandarin-Duck) • [Monal](https://github.com/frikinzi/creatures_mod/wiki/Monal) • [Pelican](https://github.com/frikinzi/creatures_mod/wiki/Pelican) • [Pygmy Goose](https://github.com/frikinzi/creatures_mod/wiki/Pygmy-Goose) • [Skua](https://github.com/frikinzi/creatures_mod/wiki/Skua) • [Spoonbill](https://github.com/frikinzi/creatures_mod/wiki/Spoonbill) • [Wild Duck](https://github.com/frikinzi/creatures_mod/wiki/Wild-Duck) • [Wood Duck](https://github.com/frikinzi/creatures_mod/wiki/Wood-Duck)|
 
 | Fowl | [Capercaillie](https://github.com/frikinzi/creatures_mod/wiki/Capercaillie) • [Dove/Pigeon](https://github.com/frikinzi/creatures_mod/wiki/Dove) • [Goose](https://github.com/frikinzi/creatures_mod/wiki/Goose) • [Peafowl](https://github.com/frikinzi/creatures_mod/wiki/Peafowl) |
+
 | Fowl | [Capercaillie](https://github.com/frikinzi/creatures_mod/wiki/Capercaillie) • [Dove/Pigeon](https://github.com/frikinzi/creatures_mod/wiki/Dove) • [Goose](https://github.com/frikinzi/creatures_mod/wiki/Goose) • [Peafowl](https://github.com/frikinzi/creatures_mod/wiki/Peafowl) • [Pheasant](https://github.com/frikinzi/creatures_mod/wiki/Pheasant) |
 
 | Other | [Kingfisher](https://github.com/frikinzi/creatures_mod/wiki/Kingfisher) • [Lapwing](https://github.com/frikinzi/creatures_mod/wiki/Lapwing) • [Roller Bird](https://github.com/frikinzi/creatures_mod/wiki/Roller-Bird)|
