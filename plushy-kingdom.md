@@ -1,0 +1,2 @@
+ever sick of having 0 plushys well this is the mod for you this mod will add aton of plushys this mod will add the following plushys dib, gaz gir and many more and so many cool animals! how this will experiance the player is they will have to look around the world to find the mertirals to build them and look around to catch lead and find animals
+![Minecraft__1 16 5_5_22_2023_9_25_33_PM](https://github.com/frikinzi/frikinzis_fauna/assets/84478191/bd458940-d7b5-41a4-b1be-209d5b76b4cc)
