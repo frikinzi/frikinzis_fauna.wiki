@@ -27,6 +27,16 @@ Wild ducks drop 1-2 <img src="https://i.imgur.com/Atkuxoo.png" width=20> and 1 <
 | 1 | Torrent Duck | <img src='https://i.imgur.com/qnH0Z1V.png' width=100> | <img src='https://i.imgur.com/gahCXwZ.png' width=100> | 
 | 2 | Redhead Duck | <img src='https://i.imgur.com/NQR2oLK.png' width=100> | <img src='https://i.imgur.com/QAnWhgy.png' width=100> | 
 | 3 | Green-Winged Teal | <img src='https://i.imgur.com/IUfB7Te.png' width=100> | <img src='https://i.imgur.com/hfFQB4N.png' width=100> | 
+| 4 | Ruddy Duck | <img src='https://i.imgur.com/IUfB7Te.png' width=100> | <img src='https://i.imgur.com/hfFQB4N.png' width=100> | 
+| 5 | Mallard Duck | <img src='https://i.imgur.com/IUfB7Te.png' width=100> | <img src='https://i.imgur.com/hfFQB4N.png' width=100> | 
+| 6 | Ring Teal | <img src='https://i.imgur.com/IUfB7Te.png' width=100> | <img src='https://i.imgur.com/hfFQB4N.png' width=100> | 
+| 7 | Indian Spotbill | <img src='https://i.imgur.com/IUfB7Te.png' width=100> | <img src='https://i.imgur.com/hfFQB4N.png' width=100> | 
+| 8 | White-Headed Duck | <img src='https://i.imgur.com/IUfB7Te.png' width=100> | <img src='https://i.imgur.com/hfFQB4N.png' width=100> | 
+| 9 | Chestnut Teal | <img src='https://i.imgur.com/IUfB7Te.png' width=100> | <img src='https://i.imgur.com/hfFQB4N.png' width=100> | 
+| 10 | Madagascar Teal | <img src='https://i.imgur.com/IUfB7Te.png' width=100> | <img src='https://i.imgur.com/hfFQB4N.png' width=100> | 
+| 11 | Blue-Billed Teal | <img src='https://i.imgur.com/IUfB7Te.png' width=100> | <img src='https://i.imgur.com/hfFQB4N.png' width=100> | 
+| 12 | Puna Teal | <img src='https://i.imgur.com/IUfB7Te.png' width=100> | <img src='https://i.imgur.com/hfFQB4N.png' width=100> | 
+| 13 | Maccoa Duck | <img src='https://i.imgur.com/IUfB7Te.png' width=100> | <img src='https://i.imgur.com/hfFQB4N.png' width=100> | 
 
 # Gallery
 
