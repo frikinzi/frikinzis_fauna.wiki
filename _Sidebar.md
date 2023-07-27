@@ -67,4 +67,6 @@
 
 ◘ **[Items and Recipes](https://github.com/frikinzi/creatures_mod/wiki/Items)**
 
+◘ **[FAQ](https://github.com/frikinzi/frikinzis_fauna/wiki/Frequently_Asked_Questions)**
+
 ◘ **[Credits](https://github.com/frikinzi/frikinzis_fauna/wiki/Credits)**
