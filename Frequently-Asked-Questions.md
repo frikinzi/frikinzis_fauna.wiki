@@ -8,7 +8,7 @@ Currently It's just me and an artist Kiew! I don't need much help as of now, but
 
 **Can you please add x bird or x variant?**
 
-Feel free to make suggestions in ⁠suggestions, whether it’s about an animal or a feature request. I can’t put every suggestion into the mod, but I do read through everyone’s! Multiple people’s suggestions already made it in. I don’t put in suggestions based on popularity of the animal, but more about my interest in making a model for the animal.
+Feel free to make suggestions in ⁠the discord server, whether it’s about an animal or a feature request. I can’t put every suggestion into the mod, but I do read through everyone’s! Multiple people’s suggestions already made it in. I don’t put in suggestions based on popularity of the animal, but more about my interest in making a model for the animal.
 
 **Will you add extinct birds/mammals/reptiles/amphibians/nematodes/worms/yeast/flies/fleas?**
 
