@@ -14,9 +14,6 @@ Buntings fly randomly and prefer to fly towards tree tops. They will swim when i
 ### Breeding
 Buntings can be bred using wheat seeds, melon seeds or beetroot seeds. Baby buntings will follow their parents and cannot fly. Females lay 1-4 eggs, and each egg has a 40% chance of hatching. 
 
-### Taming
-Buntings can be tamed using wheat seeds, melon seeds or beetroot seeds. Once tamed, they will follow the owner, and will sit if commanded to. Using a stick, the owner can toggle following/wandering.
-
 ## Spawning
 Buntings spawn in forests in groups of 1-3. Their default spawn weight is 20.
 
