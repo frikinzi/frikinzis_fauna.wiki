@@ -1,13 +1,13 @@
-Although I have mostly worked on the mod on my own, I wouldn't have gone this far without the generous advice and help of others. 
+I thank my amazing team (Kiew) and all the helpers along the way. The mod would have not been possible without the generous help of all of these people.
 
 # Developer
 **Frikinzi** - me, the main artist, modeler and coder. I started modeling in June 2021 because of my frustration at the lack of birds and freshwater fish in Minecraft mods. I was heavily inspired by other animal mods such as Pawprints, ZAWA, better animals plus, etc.
 
 # Artists
-**Kiew** - a texturer and modeler who has contributed multiple fish and bird models. 
+**Kiew** - Kiew is an artist who has contributed most of the recent new birds and fish. Many of people's favorites were modeled and textured by Kiew (including the arapaima, secretarybird, etc.)
 
 # Helpers
-**P-Plum** - contributed the Ibis model and has general gave helpful advice regarding modeling (especially for the lorikeets). She has also created the animal mod Pawprints.
+**P-Plum** - contributed the ibis, finch and whistling duck models and has given helpful advice regarding modeling (especially for the lorikeets). She has also created the animal mod Pawprints.
 
 **fisk** - helped with the Peafowl model and gave helpful advice about animating it. Also the main artist of ZAWA.
 
@@ -49,6 +49,8 @@ Although I have mostly worked on the mod on my own, I wouldn't have gone this fa
 **Frikinzi** - Simplified and traditional Chinese translation
 
 **mash1133** - Japanese translation
+
+**Kiew** - French translation
 
 # Some Helpful Websites I used
 https://xeno-canto.org/ - for bird sounds
