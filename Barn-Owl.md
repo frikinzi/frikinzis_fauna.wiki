@@ -17,7 +17,7 @@ Untamed barn owls are hostile towards rabbits and little birds like chickadees. 
 Barn owls will attack anything that damages them, including players. 
 
 ### Taming
-Barn owls can be tamed with raw rabbit and small bird meat. Tamed barn owls no longer attack other animals without the owner's command and will follow their owner. They will sit when right clicked, and attack anything the owner attacks.
+Barn owls can be tamed with raw chicken, rotten flesh, and small bird meat. Tamed barn owls no longer attack other animals without the owner's command and will follow their owner. They will sit when right clicked, and attack anything the owner attacks.
 
 (1.16) By right clicking with a stick, a barn owl can be made to either wander or follow its owner.
 
