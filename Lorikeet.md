@@ -24,7 +24,7 @@ Lorikeets drop 1-2 <img src="https://i.imgur.com/s0eLgph.png" width=20> and 1 <i
 <img src="https://i.imgur.com/EKM8qJj.png" width=500>
 
 # Trivia
-
+* There is a nod to the red birb meme on YouTube. Find out what it is! (Or just search the discord server history for the answer) 
 
 # Gallery
 <img src="https://i.imgur.com/VKbzKzf.png" width=300>
