@@ -15,7 +15,7 @@ Ground hornbills walk randomly and cannot fly. They will swim when in contact wi
 Ground hornbills can be bred using mealworms. Baby ground hornbills will follow their parents. Females lay 1 egg, and each egg has a 50% chance of hatching. 
 
 ## Spawning
-Buntings spawn in savannahs in groups of 2-6. Their default spawn weight is 20.
+Ground hornbills spawn in savannahs in groups of 2-6. Their default spawn weight is 20.
 
 ## Variants
 | Variant | Species | Image ♂ | Image ♀ |
