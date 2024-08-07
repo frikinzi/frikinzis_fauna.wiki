@@ -1,8 +1,15 @@
-Welcome to Frikinzi's Fauna wiki! This mod adds 50 birds and fish into your game, making your world more alive! Here, you will find information on each animal the mod adds to the game and the mod's items and configuration. The mod is available for 1.18, 1.16, and 1.12.
+Welcome to Frikinzi's Fauna wiki! Here, you can find information on each of the 50+ birds and aquatic creatures the mod adds to the game. Scroll to the bottom of the page to see a table with links to all of the animal pages.
 
-I try to update this wiki as much as I can. Unfortunately, I have real life to deal with, so some pages might not be the most up to date. If you see something that's incorrect, feel free to bring it up in the server: https://discord.gg/xArJJrAkBg
+## Basic Information
+**Minecraft Versions:** Forge 1.12, 1.16.5, 1.18
 
-**Download**: https://www.curseforge.com/minecraft/mc-mods/creatures/files
+**Curseforge Download**: https://www.curseforge.com/minecraft/mc-mods/creatures/files
+
+**Modrinth Download**: https://modrinth.com/mod/frikinzis-fauna
+
+**Discord Server**: https://discord.gg/xArJJrAkBg
+
+Note that the Modrinth, Curseforge and Planet Minecraft links are the only official ones for the mod. Downloading from other sources may put you at risk for viruses and malware.
 
 
 ![](https://i.imgur.com/9GFWAVJ.png)
