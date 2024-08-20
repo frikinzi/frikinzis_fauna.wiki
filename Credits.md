@@ -62,4 +62,6 @@ https://ebird.org/ - for inspiration and reference images
 
 **[IntelliJ IDEA](https://www.jetbrains.com/idea/)** - Used for coding
 
+**[Java](https://www.java.com/en/)** - The programming language for the mod
+
 In general, thanks to discord members for suggestions and for all the support!
