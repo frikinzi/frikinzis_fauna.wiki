@@ -16,7 +16,7 @@ Feel free to make suggestions in ⁠the discord server, whether it’s about an 
 
 **Will you add extinct birds/mammals/reptiles/amphibians/nematodes/worms/yeast/flies/fleas?**
 
-No.
+No. It's out of the scope of the mod.
 
 **What version is the mod for?**
 
