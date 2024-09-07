@@ -1,3 +1,7 @@
+**Will the mod come for 1.19/1.20?**
+
+I intend to update the mod to 1.20 at some point. Unlikely that I will port it to 1.19. I have no release date.
+
 **What is the theme of this mod?**
 
 The mod adds birds, fish and small invertebrates not usually found in other Minecraft Mods. I felt that Minecraft was lacking a lot of avians and fish. Land animals are not to be added in the near future.
@@ -47,10 +51,6 @@ You can, but sadly it’s a GeckoLib issue. The leads are there, just invisible.
 **Why can’t I open the GUI?**
 
 You must right click a bird with the book in hand.
-
-**Will the mod come for 1.19/1.20?**
-
-I intend to update the mod to 1.20 at some point. Unlikely that I will port it to 1.19
 
 **Why did nothing hatch from my egg/roe?**
 
