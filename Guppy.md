@@ -7,17 +7,17 @@
 |**Internal Name:**|
 |guppy|
 
-**Guppies** are a popular aquarium freshwater fish.
+**Guppies** are a popular aquarium freshwater fish. In real life, they are livebearers, meaning they do not lay eggs (although this is not true in game).
 
 # Behavior
 ## Movement
 Guppies move around in water randomly. If on land, they will not move and will eventually die.
 
 # Spawn
-Guppies spawn in rivers and swamps and lakes in forests with a weight of 20 and in groups of 3-8. In 1.16, they do not spawn because of a bug.
+Guppies spawn in rivers and swamps and lakes in forests with a weight of 20 and in groups of 3-8.
 
 # Drops
-Guppies are planned to drop 1 <img src="https://i.imgur.com/CsJQvPQ.png" width=20> (guppy tail). 
+Guppies are drop 1 <img src="https://i.imgur.com/CsJQvPQ.png" width=20> (guppy tail), which is an alchemy ingredient. 
 
 # Variants
 <img src="https://i.imgur.com/clyIHim.png" width=500>
