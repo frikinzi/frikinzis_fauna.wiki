@@ -32,4 +32,4 @@ Magpies drop 1-2 <img src="https://static.wikia.nocookie.net/minecraft_gamepedia
 | 6 | Sri Lanka Blue Magpie | <img src='https://i.imgur.com/O0MfASO.png' width=100> |
 
 # Gallery
-
+<img src='https://media.discordapp.net/attachments/880780272814161962/1124711314481238076/Screen_Shot_2023-07-01_at_10.40.51_PM.png?ex=67dc2909&is=67dad789&hm=5c739002be7c794cbbf7d2ac24a15f9be4c57aed1df261d086e4c040949a847b&=&format=webp&quality=lossless&width=1720&height=1088' width=400>
