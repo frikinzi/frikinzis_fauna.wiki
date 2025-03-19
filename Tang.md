@@ -14,7 +14,7 @@
 Blue tang move around in water randomly. If on land, they will not move and will eventually die.
 
 ## Spawn
-Blue tang spawn in oceans with a weight of 20 and in groups of 1.
+Blue tang spawn in warm oceans with a weight of 20 and in groups of 1.
 
 # Variants
 ## Variants
