@@ -1,6 +1,6 @@
 **Will the mod come for 1.19/1.20?**
 
-I intend to update the mod to 1.20 at some point. Unlikely that I will port it to 1.19. I have no release date.
+A 1.20.1 port is in progress. Please see the Discord server for updates.
 
 **What is the theme of this mod?**
 
@@ -8,7 +8,7 @@ The mod adds birds, fish and small invertebrates not usually found in other Mine
 
 **Who is working on the mod? Do you need team members?**
 
-Currently It's just me and an artist Kiew! I don't need much help as of now, but model /art donations etc. are welcome.
+Currently It's just me and Kiew! I don't need much help as of now, but model /art donations etc. are welcome.
 
 **Can you please add x bird or x variant?**
 
@@ -62,8 +62,8 @@ https://github.com/frikinzi/frikinzis_fauna/wiki/Breeding
 
 **Can fish breed?**
 
-1.12: yes, by feeding them with their favorite food.
-1.16: In 1.5.0, fish are able to breed. You can either throw their favorite food at them when there are at least 2 fish in the area, or hand feed them.
+1.12: yes, same as vanilla breeding
+1.16+: In 1.5.0+, fish are able to breed. You can either throw their favorite food at them when there are at least 2 fish in the area, or hand feed them.
 
 **Can I make a video about Frikinzi's Fauna?**
 
@@ -71,6 +71,6 @@ Yes! I'd love to see it too, so drop a link in the discord or send it to me!
 
 **Will x feature from x new version be in x older version?**
 
-Yes eventually
+Yes, eventually.
 
 Note: only new animals will be added to 1.12, and not new features (i.e. breeding mechanic) 
