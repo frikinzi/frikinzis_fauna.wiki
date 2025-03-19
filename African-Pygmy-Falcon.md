@@ -27,9 +27,9 @@ Pygmy falcons can be bred with raw chicken, raw rabbit, rotten flesh, or small b
 
 ## Variants
 <img src='https://i.imgur.com/15vOb2C.png' width=100><br>
-male
+Male
 
 <img src='https://i.imgur.com/woIKqWg.png' width=100> <br>
-female
+Female
 
 ## Gallery
