@@ -1,7 +1,7 @@
 # Skua
 | **Skua**  |
 | ------------- |
-| <img src="https://i.imgur.com/Y5AKYY5.png" width = 200> |
+| <img src="https://i.imgur.com/Y5AKYY5.png" width = 200> <p><img src="https://i.postimg.cc/sx3GcnnQ/skua-babyshow.png" width = 100></p> |
 | **Animal Stats** |
 | **Health:** <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><br>**Drops:** 1-2 <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/e2/Feather_JE3_BE2.png/revision/latest/scale-to-width-down/160?cb=20190430052113" width=20>, 1 <img src='https://i.imgur.com/St9uZv8.png' width=20> | 
 
