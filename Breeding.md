@@ -8,7 +8,7 @@ To breed two birds, one must find a male and a female. Some birds have sexual di
 
 _Examples of sexual dimorphism in birds_
 
-After a male and female are found, feed them with the appropriate food and they should mate, laying a number of eggs determined by their **clutch size** (can be configured for each species). Each egg will hatch in 5-10 minutes, and a hatching animation will display when there are less than 500 ticks (25 seconds) left. To view the status of an egg, use Frikinzi's Guide on it.
+After a male and female are found, feed them with the appropriate food and they should mate, laying a random number of eggs with a maximum **clutch size** that varies between species (can be configured for each species). Each egg will hatch in 5-10 minutes, and a hatching animation will display when there are less than 500 ticks (25 seconds) left. To view the status of an egg, use Frikinzi's Guide on it.
 
 <img src="https://imgur.com/BWd6x0T.png" width = 400>
 
