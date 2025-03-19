@@ -21,4 +21,6 @@ An egg may or may not hatch, which is determined by an individual species's **ha
 ## Fish Breeding
 Fish can be bred using their preferred food item. You can either feed fish by throwing the item into the water or directly feeding a fish with your hand. Once a fish eats the food, if there is another fish within a certain radius of it, it will lay some roe. These roe will hatch around 6000 ticks (5 minutes) by default, but this setting can be changed in the config. 
 
+As of 1.7.0, fish can only be bred with the crafted items algae wafer and fish food. Algae wafers are for herbivores, and fish food are for carnivores/omnivores.
+
 Note: there is a bug where fish roe in 1.18 die in water due to not being registered as a water entity. To work around this, I suggest making the hatch time very short (i.e. 100 ticks) so that they hatch before they drown.
