@@ -1,5 +1,5 @@
-# Blue Tang
-| **Blue Tang**  |
+# Tang
+| **Tang**  |
 | ------------- |
 | <img src="https://i.postimg.cc/ts1N9r0C/tang1.png" width = 200> |
 | **Animal Stats** |
@@ -7,7 +7,7 @@
 | **Internal Name** |
 | blue_tang |
 
-**Blue tang** are well-known tropical fish found in oceans. 
+**Tang** are tropical fish found in oceans. 
 
 ## Behavior
 ### Movement
