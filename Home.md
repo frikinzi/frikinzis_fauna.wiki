@@ -3,6 +3,8 @@ Welcome to **Frikinzi's Fauna wiki**! Here, you can find information on each of 
 ## Basic Information
 **Minecraft Versions:** Forge 1.12, 1.16.5, 1.18
 
+**Most Recent Mod Version:** 1.7.0 for MC 1.16.5 (Ocean Update)
+
 **Dependencies**: Geckolib for Forge v3.0.0+
 
 **Modrinth Download**: https://modrinth.com/mod/frikinzis-fauna
