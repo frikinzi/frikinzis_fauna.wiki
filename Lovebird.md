@@ -5,7 +5,7 @@
 | **Animal Stats** |
 | **Health:** <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><br> **Attack Damage:** <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><br>**Drops:** 1-2 <img src="https://i.imgur.com/s0eLgph.png" width=20>, 1 <img src='https://i.imgur.com/St9uZv8.png' width=20> or <img src="https://i.imgur.com/nn5PQ9N.png" width=20> (on fire) | 
 
-**Lovebirds** are colorful parrots native to Africa. They are aggressive but make loving pets when treated right. 
+A **Lovebird** is a passive tamable mob added in the initial release of the mod. 
 
 # Behavior
 ## Movement
@@ -16,6 +16,8 @@ Eluding to their aggressive nature in real-life, lovebirds will attack other bir
 
 ## Taming
 Lovebirds can be tamed using wheat seeds, melon seeds or beetroot seeds. They will follow the player and sit when commanded to. They will not sleep when following the player.
+
+Tamed lovebirds will land on the owner's head (v1.7.0+). 
 
 # Spawning
 Lovebirds (wild-type variants) can spawn in savannah biomes with a spawn rate of 25 and in groups of 2-6.
@@ -44,4 +46,4 @@ Lovebirds can be bred using wheat seeds, pumpkin seeds or beetroot seeds. A fema
 | 13 | Peach-Faced Lovebird (Aquamarine) | Yes | <img src='https://i.imgur.com/UYOaQB1.png' width=100> |
 
 # Gallery
-
+<img src="https://media.discordapp.net/attachments/1026631913680666655/1269708759706632242/2024-08-04_13.28.05.png?ex=67dda1ee&is=67dc506e&hm=0a0264a299efaf8d40a90c2ea9717989f00e36cae1a2e9873b79eb04996cc50d&=&format=webp&quality=lossless&width=1936&height=1088" width = 400>
