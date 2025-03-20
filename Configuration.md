@@ -2,6 +2,45 @@
 
 Here you will find details on how to configure the mod. Each section details what you can enable/disable and change values.
 
+In 1.16+, the configuration file is in the `.minecraft` folder at `config/frikinzis-fauna-common.toml`.
+
+## Birds Configuration
+This is what an example individual bird configuration looks like:
+
+	`#Enable/disable raven spawns`
+
+	`"Raven Spawns" = true`
+
+	`#Spawn weight for raven`
+
+	`"Raven Spawn Weight" = 25`
+
+	`#Min group for raven`
+
+	`"Raven Min Group" = 1`
+
+	`#Max egg clutch size for ravens`
+
+	`"Raven Clutch Size" = 7`
+
+	`#Max group for raven`
+
+	`"Raven Max Group" = 3`
+
+	`#Hatch chance for each raven egg`
+
+	`"Raven Hatch Chance" = 0.4`
+
+`Bird Spawns` dictates whether a bird will spawn naturally or not in the world.
+
+`Bird Spawn Weight` dictates how common a bird should spawn. The higher the number, the higher the spawn rate.
+
+`Min Group` represents the smallest number of birds that can naturally spawn together in a group. 
+
+`Max Group` represents the maximum naturally spawned group size.
+
+`Hatch Chance` is the probability that an egg will successfully hatch into a baby. Set it to 1.0 if you want guaranteed hatching.
+
 ## Gameplay
 ### Animal behavior
 ```
