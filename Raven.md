@@ -24,9 +24,9 @@ Ravens spawn in forests in groups of 1-3. Their default spawn weight is 25. Ther
 
 ## Summon Command
 ```
-/summon creatures:raven ~ ~ ~ {Variant:2}
+/summon creatures:raven ~ ~ ~ {Variant:5} 
 ```
-The above command will spawn an albino raven.
+The above command will spawn an albino raven. Note that prior to 1.7.0, the variant number for the albino raven is 2.
 
 ## Variants
 ### 1.6.0 onwards
