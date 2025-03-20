@@ -19,6 +19,10 @@ The player can pick up an egg with an empty hand (by right clicking, not hitting
 An egg may or may not hatch, which is determined by an individual species's **hatch chance** (again, can be configured). If the egg breaks and nothing hatched, you must breed the parents again for another chance. If a baby bird hatched, congratulations! Just keep the baby bird safe from skuas, which attack all baby animals.
 
 ## Fish Breeding
+<img src="https://i.postimg.cc/65jcxhKx/2023-03-08-18-36-50.png" width = 400>
+
+_Arapaima roe_
+
 Fish can be bred using their preferred food item. You can either feed fish by throwing the item into the water or directly feeding a fish with your hand. Once a fish eats the food, if there is another fish within a certain radius of it, it will lay some roe. These roe will hatch around 6000 ticks (5 minutes) by default, but this setting can be changed in the config. 
 
 As of 1.7.0, fish can only be bred with the crafted items algae wafer and fish food. Algae wafers are for herbivores, and fish food are for carnivores/omnivores.
