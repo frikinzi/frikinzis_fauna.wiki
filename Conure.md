@@ -7,7 +7,7 @@
 |**Internal Name:**|
 |conure|
 
-**Conures** are colorful parrots found in a variety of habitats. 
+A **Conure** is a passive tamable mob found in forests. 
 
 ## Behavior
 ### Movement
