@@ -1,7 +1,7 @@
 # Raven
 | **Raven**  |
 | ------------- |
-| <img src="https://i.imgur.com/nDWZU9w.png" width = 200> |
+| <img src="https://i.postimg.cc/5tQwVqtj/raven1show.png" width = 200> |
 | **Animal Stats** |
 | **Health:** <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><br>**Drops:** 1-2 <img src="https://i.imgur.com/DEVoHjm.png" width=20>, 1 <img src='https://i.imgur.com/St9uZv8.png' width=20> or <img src="https://i.imgur.com/nn5PQ9N.png" width=20> (on fire) | 
 
@@ -29,11 +29,22 @@ Ravens spawn in forests in groups of 1-3. Their default spawn weight is 25. Ther
 The above command will spawn an albino raven.
 
 ## Variants
+### 1.6.0 onwards
+
+| No. | Species | Image |
+| ------------- | ------------- | ------------- |
+| 1 | Common Raven | <img src='https://i.postimg.cc/5tQwVqtj/raven1show.png' width=100> |
+| 2 | Brown-Necked Raven | <img src='https://i.postimg.cc/hjFVPzJs/raven2show.png' width=100> |
+| 3 | White-Necked Raven | <img src='https://i.postimg.cc/9MGZ4mZh/raven3show.png' width=100> |
+| 4 | Thick-Billed Raven | <img src='https://i.postimg.cc/T1fmgzJW/raven4show.png' width=100> |
+
+### Pre-1.6.0
 
 | No.| Species/type | Spawn Chance | Image |
 | ------------- | ------------- | ------------- | ------------- |
 | 1 | Wild-Type | 99.999% | <img src='https://i.imgur.com/nDWZU9w.png' width=100> |
 | 2 | Albino | 0.001% | <img src='https://i.imgur.com/rjmNprS.png' width=100> |
+
 
 
 ## Gallery
