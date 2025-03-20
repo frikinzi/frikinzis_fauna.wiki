@@ -12,7 +12,7 @@
 Pelicans fly around quickly and randomly and prefer to fly towards trees. They will swim when in water, and swim faster than other birds. Being diurnal, they sleep at night.
 
 ## Breeding
-Pelicans can be bred with fish.
+Pelicans can be bred with raw cod, raw salmon, tropical fish, crab pincers, and raw trout. 
 
 # Spawn
 Pelicans will spawn in beach biomes in groups of 3-5.
