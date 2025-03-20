@@ -7,17 +7,17 @@
 |**Internal Name:**|
 |shrimp|
 
-**Cherry Shrimp** are popular aquarium invertebrates.
+A **Cherry Shrimp** is a passive aquatic mob. It is the source of raw shrimp, which is edible and can be used to breed some birds.
 
 # Behavior
 ## Movement
 Shrimp move around in water randomly. If on land, they will not move and will eventually die.
 
 # Spawn
-Shrimp are planned to spawn in rivers and swamps and lakes in forests with a weight of 20 and in groups of 4-10.
+Shrimp spawn in rivers and swamps and lakes in forests with a weight of 20 and in groups of 4-10.
 
 # Drops
-Shrimp are planned to drop 1 <img src="https://i.imgur.com/3dHZolu.png" width=20> or 1 <img src='https://i.imgur.com/boHD8d5.png' width = 20> when on fire. 
+Shrimp drop 1 <img src="https://i.imgur.com/3dHZolu.png" width=20> or 1 <img src='https://i.imgur.com/boHD8d5.png' width = 20> when on fire. 
 
 # Variants
 
