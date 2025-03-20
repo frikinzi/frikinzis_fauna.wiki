@@ -1,5 +1,5 @@
 # Animals
-<img src='https://user-images.githubusercontent.com/86448602/174813293-82cc8768-82e9-43f0-8a38-62472f839d32.png' width=500>
+<img src='https://i.postimg.cc/pd7xd3bK/CREATURES-MOD-LOGO-1-3.png' width=500>
 
 The animals are the focus of the mod. Many of the animals (i.e. the parrots, raptors, finches, ravens, etc.) can be tamed, and will follow the player on command. 
 
