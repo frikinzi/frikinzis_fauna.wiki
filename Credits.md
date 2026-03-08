@@ -11,6 +11,8 @@ I thank my amazing team (Kiew) and all the helpers along the way. The mod would 
 
 **fisk** - helped with the Peafowl model and gave helpful advice about animating it. Also the main artist of ZAWA.
 
+**Astemir** - Programmed the 1.16.5 parrot sitting on shoulder feature
+
 
 # Beta Testers
 **Cloud Owl**
