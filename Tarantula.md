@@ -5,14 +5,14 @@
 | **Animal Stats** |
 | **Health:** <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><br>**Drops:** 1 <img src="https://static.wikia.nocookie.net/minecraft/images/a/a0/String.png/revision/latest?cb=20190908165923" width=20> | 
 
-**Tarantulas** are a family of large spiders that are often misunderstood. They were added in the 1.5.0 Color Update.
+**Tarantulas** are a family of large spiders. They were added in the 1.5.0 Color Update.
 
 ## Behavior
 ### Movement
 Tarantulas wander randomly and are able to climb vertical surfaces (although they take fall damage). 
 
 ### Breeding
-Tarantulas can be bred with mealworms, which can be found by breaking either podzol or farmland. One breeding produces 10 baby brown tarantulas. After breeding, the female becomes hostile to the male, usually killing him. 
+Tarantulas can be bred with mealworms, which can be found by breaking either podzol or farmland. One successful breeding produces 1-5 baby tarantulas. After breeding, the female has a 50% chance of becoming hostile to the male, usually killing him. 
 
 ### Defensive Behavior
 Tarantulas will run away from the Player, but will retaliate and inflict poison if attacked. Old world tarantulas, such as the orange baboon tarantula will display a threat pose if the player manages to get close.
