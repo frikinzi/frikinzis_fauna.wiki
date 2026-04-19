@@ -67,8 +67,8 @@
 
 ◘ **[Items and Recipes](https://github.com/frikinzi/creatures_mod/wiki/Items)**
 
+◘ **[Field Guide](https://github.com/frikinzi/frikinzis_fauna/wiki/Field-Guide)**
+
 ◘ **[FAQ](https://github.com/frikinzi/frikinzis_fauna/wiki/Frequently-Asked-Questions)**
 
 ◘ **[Credits](https://github.com/frikinzi/frikinzis_fauna/wiki/Credits)**
-
-◘ **[Field Guide](https://github.com/frikinzi/frikinzis_fauna/wiki/Field-Guide)**
