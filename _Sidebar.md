@@ -69,6 +69,8 @@
 
 ◘ **[Field Guide](https://github.com/frikinzi/frikinzis_fauna/wiki/Field-Guide)**
 
+◘ **[Fishing](https://github.com/frikinzi/frikinzis_fauna/wiki/Fishing)**
+
 ◘ **[FAQ](https://github.com/frikinzi/frikinzis_fauna/wiki/Frequently-Asked-Questions)**
 
 ◘ **[Credits](https://github.com/frikinzi/frikinzis_fauna/wiki/Credits)**
