@@ -27,8 +27,6 @@ Each cast consumes one piece of bait. Without bait, only the normal vanilla fish
 2. Nearby Frikinzi's Fauna fish will swim toward the hook
 3. Wait for a bite and reel in as normal
  
-![Fish swimming toward hook](SCREENSHOT_fish_hook)
- 
 When reeled in, the fish is flung toward the player, allowing for easy capture with a Fishing Net Item (or . If you have the **Field Guide** in your inventory, the fish is automatically discovered and a discovery message appears in chat.
  
 If the player has a Fishing Storage Bin item, the fish will be automatically stored in the bin instead of 
