@@ -1,5 +1,7 @@
 # Fishing
 
+**This content is only available in 1.20.1**
+
 Frikinzi's Fauna adds a custom fishing system that allows players an alternative method to easily catch, discover, and store the mod's fish species. 
  
 ## Baited Rod
