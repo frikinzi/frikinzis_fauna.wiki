@@ -16,7 +16,7 @@ The Field Guide can be crafted as follows (1 duck feather and 1 book):
 
 <img src="https://i.imgur.com/5GsYf6b.png" width = 500>
 
-Duck feathers are dropped passively from wild ducks, mandarin ducks, or wood ducks.
+Duck feathers are dropped passively from wild ducks, mandarin ducks, or wood ducks. You can also kill them, but you would be a monster for doing that.
  
 ## Usage
  
