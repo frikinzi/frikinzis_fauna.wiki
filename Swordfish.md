@@ -15,6 +15,8 @@ Swordfish move around in water randomly. If on land, they will not move and will
 
 Swordfish will attack smaller fish mobs. While they are aggressive, they will swim very quickly.
 
+Swordfish will fight back if hurt.
+
 ## Spawn
 Swordfish spawn in oceans with a weight of 10 and in groups of 1.
 
