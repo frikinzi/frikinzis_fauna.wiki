@@ -14,18 +14,18 @@ Seagulls fly around quickly and randomly and prefer to fly towards trees. They w
 ## Breeding
 Seagulls can be bred with raw cod, raw salmon, tropical fish, crab pincers, raw trout, and bread. 
 
-# Spawn
-Seagulls will spawn in beach biomes in groups of 3-5.
-
-# Drops
-Seagulls drop 1-2 <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/e2/Feather_JE3_BE2.png/revision/latest/scale-to-width-down/160?cb=20190430052113" width=20>, and 1 <img src='https://i.imgur.com/St9uZv8.png' width=20>.
-
-# Stealing
+## Stealing
 Seagulls will steal any food item held in the Player's main hand. After stealing, a message will be shown to the player, and the seagull will fly away and flee from the Player as long as it has food in its mouth. After 12 seconds, the food will be consumed by the seagull, healing it depending on the nutritional value of the food.
 
 A seagull cannot steal again for 1-3 minutes after stealing food.
 
 If the seagull is hit, it will drop the food. However, it will become hostile to the Player and call any nearby seagulls for help. 
+
+# Spawn
+Seagulls will spawn in beach biomes in groups of 3-5.
+
+# Drops
+Seagulls drop 1-2 <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/e2/Feather_JE3_BE2.png/revision/latest/scale-to-width-down/160?cb=20190430052113" width=20>, and 1 <img src='https://i.imgur.com/St9uZv8.png' width=20>.
 
 # Variants
 ## Variants
