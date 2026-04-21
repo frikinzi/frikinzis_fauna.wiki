@@ -1,4 +1,4 @@
-Welcome to **Frikinzi's Fauna wiki**! Here, you can find information on each of the 50+ birds and aquatic creatures the mod adds to the game. Scroll to the bottom of the page to see a table with links to all of the animal pages.
+Welcome to **Frikinzi's Fauna wiki**! Here, you can find information on each of the 101 birds and aquatic creatures (as of 1.20.1) the mod adds to the game. Scroll to the bottom of the page to see a table with links to all of the animal pages.
 
 ## Basic Information
 **Minecraft Versions:** Forge 1.12, 1.16.5, 1.18, and 1.20.1
