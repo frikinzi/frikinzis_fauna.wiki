@@ -38,6 +38,9 @@ Barracudas spawn in hot ocean biomes, like coral reefs. They are solitary and do
 | 2 | Great Barracuda (Atlantic) | *Sphyraena barracuda* | <img src="https://i.imgur.com/ffDM6CX.png" width=300> |
 | 3 | Guinean Barracuda | *Sphyraena afra* | <img src="https://i.imgur.com/sV2JuXk.png" width=300> |
  
+## Credits
+Modeled and textured by Kiew
+
 ## Summon Command
  
 ```
