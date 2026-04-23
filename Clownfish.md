@@ -1,7 +1,7 @@
 # Clownfish
 | **Clownfish**  |
 | ------------- |
-| <img src="https://i.imgur.com/placeholder.png" width = 200> |
+| <img src="https://i.imgur.com/bCauGs9.png" width = 200> |
 | **Animal Stats** |
 | **Health:** <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/16?cb=20200823130125"><br>**Drops:** Tropical Fish<br>**Food:** <img src="https://i.imgur.com/placeholder.png" width=16> Fish Food |
 | **Internal Name** |
@@ -26,14 +26,14 @@ Clownfish can be caught in a bucket. They can also be obtained through Fishing a
 ## Species
 | Variant | Species | Scientific Name | Image |
 | ------- | ------- | --------------- | ------- |
-| 1 | Ocellaris Clownfish | *Amphiprion ocellaris* | <img src="https://i.imgur.com/placeholder.png" width=100> |
-| 2 | Orange Clownfish | *Amphiprion percula* | <img src="https://i.imgur.com/placeholder.png" width=100> |
-| 3 | Maroon Clownfish | *Premnas biaculeatus* | <img src="https://i.imgur.com/placeholder.png" width=100> |
-| 4 | Tomato Clownfish | *Amphiprion frenatus* | <img src="https://i.imgur.com/placeholder.png" width=100> |
-| 5 | Cinnamon Clownfish | *Amphiprion melanopus* | <img src="https://i.imgur.com/placeholder.png" width=100> |
-| 6 | Saddleback Clownfish | *Amphiprion polymnus* | <img src="https://i.imgur.com/placeholder.png" width=100> |
-| 7 | Orange Skunk Clownfish | *Amphiprion sandaracinos* | <img src="https://i.imgur.com/placeholder.png" width=100> |
-| 8 | Pink Skunk Clownfish | *Amphiprion perideraion* | <img src="https://i.imgur.com/placeholder.png" width=100> |
+| 1 | Ocellaris Clownfish | *Amphiprion ocellaris* | <img src="https://i.imgur.com/bCauGs9.png" width=100> |
+| 2 | Orange Clownfish | *Amphiprion percula* | <img src="https://i.imgur.com/COv3utC.png" width=100> |
+| 3 | Maroon Clownfish | *Premnas biaculeatus* | <img src="https://i.imgur.com/TuSmmUX.png" width=100> |
+| 4 | Tomato Clownfish | *Amphiprion frenatus* | <img src="https://i.imgur.com/wzXCeDG.png" width=100> |
+| 5 | Cinnamon Clownfish | *Amphiprion melanopus* | <img src="https://i.imgur.com/fUzX2JC.png" width=100> |
+| 6 | Saddleback Clownfish | *Amphiprion polymnus* | <img src="https://i.imgur.com/TKdOyFG.png" width=100> |
+| 7 | Orange Skunk Clownfish | *Amphiprion sandaracinos* | <img src="https://i.imgur.com/K8pa4oT.png" width=100> |
+| 8 | Pink Skunk Clownfish | *Amphiprion perideraion* | <img src="https://i.imgur.com/FyqVELF.png" width=100> |
 
 ## Breed-Only Variants
 Each species has multiple subvariants representing different color morphs. The Ocellaris Clownfish has the most with 17 subvariants, while the Orange Skunk and Pink Skunk Clownfish each have only 1.
