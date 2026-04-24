@@ -12,7 +12,12 @@
 Pelicans fly around quickly and randomly and prefer to fly towards trees. They will swim when in water, and swim faster than other birds. Being diurnal, they sleep at night.
 
 ## Breeding
-Pelicans can be bred with raw cod, raw salmon, tropical fish, crab pincers, and raw trout. 
+Pelicans can be bred with raw cod, raw salmon, tropical fish, crab pincers, and raw trout. They lay up to 3 eggs.
+
+## Fish storing
+Pelicans will pick up and store fish and other food in their throat pouch, which can hold up to 10 items. While carrying food, their mouth will appear open. The first two items are displayed in the mouth. They will slowly eat stored food over time, healing 2 hearts per item consumed. If a pelican is hurt while carrying food, it will drop all pouch contents.
+
+Pelicans can be tempted with raw cod, raw salmon, tropical fish, crab pincers, raw trout, and raw red snapper.
 
 # Spawn
 Pelicans will spawn in beach biomes in groups of 3-5.
