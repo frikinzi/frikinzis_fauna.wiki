@@ -15,7 +15,7 @@ Skuas fly around quickly and randomly and prefer to fly towards trees. Being diu
 Skuas will attempt to chase and kill any baby mob in their detection. They will also fight back when provoked.
 
 ## Stealing
-Skuas will steal any food item held in the Player's main hand. After stealing, a message will be shown to the player, and the seagull will fly away and flee from the Player as long as it has food in its mouth. After 12 seconds, the food will be consumed by the seagull, healing it depending on the nutritional value of the food.
+Skuas will steal any food item held in the Player's main hand. After stealing, a message will be shown to the player, and the skua will fly away and flee from the Player as long as it has food in its mouth. After 12 seconds, the food will be consumed by the skua, healing it depending on the nutritional value of the food.
 
 Skuas will also attempt to steal from other birds, if they are holding any food item.
 
