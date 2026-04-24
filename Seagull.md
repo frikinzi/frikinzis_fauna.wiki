@@ -39,6 +39,7 @@ Seagulls drop 1-2 <img src="https://static.wikia.nocookie.net/minecraft_gamepedi
 | 6 | Ivory Gull | <img src='https://i.postimg.cc/HnKd6zH4/seagull6show.png' width=100> |
 | 7 | Black-Billed Gull | <img src='https://i.postimg.cc/fWgzWzXt/seagull7show.png' width=100> |
 | 8 | Andean Gull | <img src='https://i.postimg.cc/vHgQcJLP/seagull8show.png' width=100> |
+| 9 | Gray Gull | <img src='https://i.imgur.com/8spmraD.png' width=100> |
 
 # Gallery
 
