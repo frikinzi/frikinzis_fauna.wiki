@@ -24,3 +24,6 @@ Penguins drop 1-2 <img src="https://static.wikia.nocookie.net/minecraft_gamepedi
 
 # Gallery
 <img src='https://i.postimg.cc/DZpMmcTs/LINEUP-PENGUINS.png' width=1200>
+
+# Easter Egg
+If a King Penguin baby (Large Penguin variant #2) is named "Pesto", it will become very large and stop growing.
