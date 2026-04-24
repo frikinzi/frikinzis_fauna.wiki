@@ -17,6 +17,8 @@ Kingfishers can be bred with fish. A male and a female must be fed for breeding 
 ## Spawning
 Kingfishers spawn in river and swamp biomes. Their default spawn weight is 20, and they spawn in groups of 3-5. They can lay up to 6 eggs, and each egg has a default hatch chance of 30%.
 
+Guam kingfishers do not spawn naturally. Instead, their eggs can be obtained via a Sniffer.
+
 ## Variants
 
 | No. | Species | Image |
@@ -27,7 +29,7 @@ Kingfishers spawn in river and swamp biomes. Their default spawn weight is 20, a
 | 4 | Belted Kingfisher | <img src='https://i.imgur.com/8q3BKD1.png' width=100> |
 | 5 | Marquesas Kingfisher | <img src='https://i.imgur.com/kYQEAnr.png' width=100> |
 | 6 | Spotted Kingfisher | <img src='https://i.imgur.com/rNxQptS.png' width=100> |
-
+| 7 | Guam Kingfisher | <img src='https://i.imgur.com/1d0CcJz.png' width=100> |
 
 ## Gallery
 
