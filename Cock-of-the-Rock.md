@@ -11,10 +11,9 @@
 
 # Behavior
 ## Movement
-Cock-of-the-Rocks fly around and walk on the ground. Being diurnal, they sleep at night.
+Cock-of-the-Rocks fly around randomly. Being diurnal, they sleep at night.
 
-## Timidity
-Cock-of-the-Rocks are shy and will avoid players within 6 blocks.
+They are shy and will avoid players within 6 blocks.
 
 ## Breeding
 Cock-of-the-Rocks can be bred with sweet berries, melon slices, and apples.
