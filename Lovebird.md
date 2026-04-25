@@ -12,7 +12,7 @@ A **Lovebird** is a passive tamable mob added in the initial release of the mod.
 Lovebirds fly randomly and prefer to fly towards tree tops. They will swim when in contact with water. Being diurnal, they sleep at night.
 
 ## Aggression
-Eluding to their aggressive nature in real-life, lovebirds will attack other birds such as chickens. They will also fight back when attacked.
+Eluding to their aggressive nature in real-life, lovebirds will fight back when attacked.
 
 ## Taming
 Lovebirds can be tamed using wheat seeds, melon seeds or beetroot seeds. They will follow the player and sit when commanded to. They will not sleep when following the player.
