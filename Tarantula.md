@@ -37,6 +37,7 @@ Tarantulas spawn in jungles and dry biomes such as deserts. Different species sp
 | 12 | Purple Tree Tarantula | Jungle | <img src='https://i.imgur.com/jdbol0x.png' width=100> |
 | 13 | Neon Blue Leg Tarantula | Jungle | <img src='https://i.imgur.com/Owgh9Kj.png' width=100> |
 | 14 | Amazonian Pink Toe Tarantula | Jungle | <img src='https://i.imgur.com/K0xO31I.png' width=100> |
+| 15 | Red Leg Tarantula | Desert | <img src='https://i.imgur.com/e4WjxDJ.png' width=100> |
 
 ### Baby Tarantulas
 <img src='https://i.imgur.com/JB7D7q0.png' width=50> <img src='https://i.imgur.com/c0t58qb.png' width=50>
