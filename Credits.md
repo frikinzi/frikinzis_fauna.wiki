@@ -13,6 +13,8 @@ I thank my amazing team (Kiew) and all the helpers along the way. The mod would 
 
 **Astemir** - Programmed the 1.16.5 parrot sitting on shoulder feature
 
+**Funny Jamie** - Contributed the 18th dove variant (superb fruitdove)
+
 
 # Beta Testers
 **Cloud Owl**
@@ -42,6 +44,22 @@ I thank my amazing team (Kiew) and all the helpers along the way. The mod would 
 **Captain Meg** - 1.5.0 tester
 
 **Dripius Maximus** - 1.5.0 tester
+
+**Jellybean** - 1.8.0 tester
+
+**De hulplijn** - 1.8.0 tester
+
+**jb** - 1.8.0 tester, additionally created promo renders
+
+**simplymadi** - 1.8.0 tester
+
+**De hulplijn** - 1.8.0 tester
+
+**1973RENO** - 1.8.0 tester
+
+**Kaja** - 1.8.0 tester
+
+**Gizmo** - 1.8.0 tester
 
 # Translators
 **Sophia** - Portuguese translation
