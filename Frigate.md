@@ -32,3 +32,6 @@ Frigates drop 1-2 <img src="https://static.wikia.nocookie.net/minecraft_gamepedi
 | 3 | Ascension Frigate | <img src='https://i.postimg.cc/hPrjXJYs/frigate3fshow.png' width=100> | <img src='https://i.postimg.cc/Njj0msqc/frigate3mshow.png' width=100> | 
 | 4 | Christmas Island Frigate | <img src='https://i.postimg.cc/rwZw9BMt/frigate4fshow.png' width=100> | <img src='https://i.postimg.cc/7LCYtKZt/frigate4mshow.png' width=100> |
 | 5 | Lesser Frigate | <img src='https://i.postimg.cc/1zLRkDgm/frigate5fshow.png' width=100> | <img src='https://i.postimg.cc/Qt1NhV5p/frigate5mshow.png' width=100> | 
+
+# Gallery
+<img src="https://i.imgur.com/zEo60mi.gif" width=300>
