@@ -69,7 +69,7 @@ The following fish can be caught and transported in buckets: Koi, Dottyback, Pik
 ## Other Items
 * <img src='https://i.imgur.com/2EhwNSo.png' width=30> <img src='https://i.imgur.com/Cozyx3w.png' width=30> <img src='https://i.imgur.com/jPghDCA.png' width=30> **Feathers** are dropped by different types of birds. They are alchemy ingredients. Types include Duck Feather, Bird of Prey Feather, Raven Feather, Parrot Feather, and Peafowl Feather.
 * <img src='https://i.imgur.com/VGyjh1u.png' width=30> **Guppy Tails** are dropped by guppies. They are alchemy ingredients.
-* <img src='https://i.imgur.com/bBqrjNT.png' width=30> **Crab Pincers** are dropped by ghost crabs. They can be used to breed spoonbills.
+* <img src='https://i.imgur.com/bBqrjNT.png' width=30> **Crab Pincers** are dropped by crabs. They can be used to breed spoonbills.
 
 ## Breeding Items
 * <img src='https://i.postimg.cc/9QHtSjLK/mealworms.png' width=30> **Mealworms** are used to breed certain insectivorous birds. They can be found by filling up the Composter Block <img src="https://minecraft.wiki/images/Composter_JE1.png?b2c39" width=30> (1.20.1) or digging up podzol <img src='https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/94/Podzol_JE2_BE2.png/revision/latest?cb=20200317200131' width=30> (pre-1.16.5). They also fill <img src='https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/50/Half_Hunger_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200823173836'> and can be eaten by the player.
