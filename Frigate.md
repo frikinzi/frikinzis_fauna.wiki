@@ -12,7 +12,7 @@ A **Frigatebird** is a passive mob that spawns in beach biomes. They were added 
 Frigates fly around quickly and randomly and prefer to fly towards trees. They will swim when in water. Being diurnal, they sleep at night.
 
 ## Breeding
-Due to a coding oversight, frigates are bred with seeds and not fish. Frigates lay 1-4 eggs, and each egg has a 50% chance to hatch.
+Frigates are bred with Cod, Salmon, or Tropical Fish items (1.20.1+). Due to a coding oversight in the 1.16.5 version, frigates are bred with seeds and not fish. Frigates lay 1-4 eggs, and each egg has a 50% chance to hatch.
 
 Males will inflate their red gular pouch when a female is nearby. In game, this is a purely cosmetic effect.
 
