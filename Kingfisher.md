@@ -26,7 +26,7 @@ Guam kingfishers do not spawn naturally. Instead, their eggs can be obtained via
 | 1 | Common Kingfisher | <img src='https://i.imgur.com/tUHoMBF.png' width=100> |
 | 2 | Dwarf Oriental Kingfisher | <img src='https://i.imgur.com/D2ot5mj.png' width=100> |
 | 3 | Forest Kingfisher | <img src='https://i.imgur.com/ShAkjwH.png' width=100> |
-| 4 | Belted Kingfisher | <img src='https://i.imgur.com/8q3BKD1.png' width=100> |
+| 4 | Belted Kingfisher | <img src='https://i.imgur.com/8q3BKD1.png' width=100><img src="https://i.imgur.com/ubOUgrH.png" width=100> |
 | 5 | Marquesas Kingfisher | <img src='https://i.imgur.com/kYQEAnr.png' width=100> |
 | 6 | Spotted Kingfisher | <img src='https://i.imgur.com/rNxQptS.png' width=100> |
 | 7 | Guam Kingfisher | <img src='https://i.imgur.com/1d0CcJz.png' width=100> |
