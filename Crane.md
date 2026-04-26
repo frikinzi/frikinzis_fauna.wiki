@@ -7,7 +7,7 @@
 | **Internal Name** |
 | `crane` |
 
-**Cranes** are large, elegant birds found across many biomes worldwide. There are 14 species. The Sarus Crane and Wattled Crane are notably larger than other species, while the Demoiselle Crane is smaller.
+**Cranes** are large, elegant birds found across many biomes worldwide. There are 14 species. The Sarus Crane and Wattled Crane are notably larger than other species, while the Demoiselle Crane is smaller. They were added in the 1.8.0 Exploration Update.
 
 # Behavior
 ## Movement
