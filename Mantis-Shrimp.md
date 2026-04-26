@@ -7,7 +7,7 @@
 | **Internal Name** |
 | `mantisshrimp` |
 
-**Mantis Shrimp** are small crustaceans that pack a powerful punch that are found in hot ocean biomes. There are 6 variants across 2 species. They are solitary and can be caught in a bucket. They display sexual dimorphism between males and females.
+**Mantis Shrimp** are small crustaceans that pack a powerful punch that are found in hot ocean biomes. There are 6 variants across 2 species. They are solitary and can be caught in a bucket.
 
 # Behavior
 ## Movement
