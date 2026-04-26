@@ -30,6 +30,7 @@ Starlings drop 1-2 <img src="https://static.wikia.nocookie.net/minecraft_gameped
 | 4 | European Starling | <img src='https://i.postimg.cc/pLzFcVcn/starling4show.png' width=100> |
 | 5 | Metallic Starling | <img src='https://i.postimg.cc/7L4TFvjt/starling5show.png' width=100> |
 | 6 | Emerald Starling | <img src='https://i.postimg.cc/8CbrDKSp/starling6show.png' width=100> |
+| 7 | Bali Myna | <img src='https://i.imgur.com/3dgAj4T.png' width=100> |
 
 # Gallery
 
