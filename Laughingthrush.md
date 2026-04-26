@@ -31,6 +31,7 @@ Laughingthrushes drop 1-2 <img src="https://static.wikia.nocookie.net/minecraft_
 | 5 | Blue-Crowned Laughingthrush | <img src='https://i.imgur.com/kNW5ksR.png' width=100> |
 | 6 | White-Cheeked Laughingthrush | <img src='https://i.imgur.com/XidormA.png' width=100> |
 | 7 | Red-Tailed Laughingthrush | <img src='https://i.imgur.com/3uZNuXb.png' width=100> |
+| 8 | Elliot's Laughingthrush | <img src='https://i.imgur.com/lk83Qff.png' width=100> |
 
 # Gallery
 
