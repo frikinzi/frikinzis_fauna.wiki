@@ -31,8 +31,7 @@ The above command will spawn a male jambu fruit dove. The variants and the numbe
 | 2 | Domestic Pigeon | Forest/Plains | <img src='https://i.imgur.com/OayjE44.png' width=100> |
 | 3 | Rose-crowned Fruit Dove | Jungle | <img src='https://i.imgur.com/qO9QNDt.png' width=100> |
 | 4 | Rock Dove | Forest/Plains | <img src='https://i.imgur.com/3Jjr9eF.png' width=100> |
-| 5 | Flame Dove ♂ | Jungle | <img src='https://i.imgur.com/6A1SQfe.png' width=100> |
-| 5 | Flame Dove ♀ | Jungle | <img src='https://i.imgur.com/IbUnQ5g.png' width=100> |
+| 5 | Flame Dove ♂ | Jungle | <img src='https://i.imgur.com/IbUnQ5g.png' width=100><img src='https://i.imgur.com/6A1SQfe.png' width=100> |
 | 6 | Golden-heart Dove | Forest | <img src='https://i.imgur.com/DO3Pnhm.png' width=100> |
 | 7 | Mindanao Bleeding-Heart | Jungle | <img src='https://i.imgur.com/DP6PXOr.png' width=100> |
 | 8 | Orange-bellied Fruit Dove | Jungle | <img src='https://i.imgur.com/rnNyELp.png' width=100> |
