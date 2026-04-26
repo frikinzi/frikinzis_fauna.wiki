@@ -3,7 +3,7 @@ Frikinzi's Fauna adds many food and other items that animals drop. This page is 
 
 ## Utility
 * <img src='https://i.postimg.cc/J7jZngmX/critter-keeper.png' width=30> **Critter Keeper** is an infinite-use item that can capture and transport any individual crabs and tarantulas. It can only store one animal at a time.
-<img src="https://i.imgur.com/MA9o8m3.png" width=500><br>
+<br><img src="https://i.imgur.com/MA9o8m3.png" width=500><br>
 * <img src='https://i.postimg.cc/R03HwC6P/bird-carrier.png' width=30> **Bird Carrier** is an infinite-use item that can capture and transport any individual birds.<br>
 <img src="https://i.imgur.com/rVE1ylm.png" width=500><br>
 * <img src="https://i.imgur.com/cXZieZ1.png" width=30> **Fishing Net** is an infinite-use item that can capture and transport any individual aquatic creatures.
