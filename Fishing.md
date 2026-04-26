@@ -29,7 +29,7 @@ Each cast consumes one piece of bait. Without bait, only the normal vanilla fish
  
 When reeled in, the fish is flung toward the player, allowing for easy capture with a Fishing Net Item (or a Bucket, if bucketable). If you have the **Field Guide** in your inventory, the fish is automatically discovered and a discovery message appears in chat.
  
-If the player has a Fishing Storage Bin item, the fish will be automatically stored in the bin instead of 
+If the player has a Fishing Storage Bin item, the fish will be automatically stored in the bin instead of being flung towards the player.
  
 ## Fish Storage Bin
  
