@@ -45,6 +45,7 @@ The above command will spawn a male jambu fruit dove. The variants and the numbe
 | 15 | Crested Pigeon | Forest | <img src='https://i.imgur.com/Sfo47mO.png' width=100> |
 | 16 | Spinifex Pigeon | Mesa | <img src='https://i.imgur.com/phh7Ncf.png' width=100> |
 | 17 | Pink Pigeon | Forest | <img src='https://i.imgur.com/xiuZ9jd.png' width=100> |
+| 18 | Superb Fruitdove | Jungle | <img src='https://i.imgur.com/I3nmEEt.png' width=100><img src="https://i.imgur.com/3orZyGV.png" width=100> |
 
 ### Old Model (Pre-1.5.0)
 | No.| Species/type | Spawn Biome | Image |
