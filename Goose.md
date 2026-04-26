@@ -26,7 +26,7 @@ Geese spawn in river and swamp biomes. Their default spawn weight is 20, and the
 | 3 | Graylag Goose | <img src='https://i.imgur.com/FHzlWmX.png' width=100> |
 | 4 | Snow Goose | <img src='https://i.imgur.com/owNJyGc.png' width=100> |
 | 5 | Orinoco Goose | <img src='https://i.imgur.com/fMkZbm1.png' width=100> |
-
+| 6 | Bar-Headed Goose | <img src='https://i.imgur.com/0VXrzmP.png' width=100> |
 
 ## Gallery
 
