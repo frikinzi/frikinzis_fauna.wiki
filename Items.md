@@ -3,13 +3,18 @@ Frikinzi's Fauna adds many food and other items that animals drop. This page is 
 
 ## Utility
 * <img src='https://i.postimg.cc/J7jZngmX/critter-keeper.png' width=30> **Critter Keeper** is an infinite-use item that can capture and transport any individual crabs and tarantulas. It can only store one animal at a time.
-* <img src='https://i.postimg.cc/R03HwC6P/bird-carrier.png' width=30> **Bird Carrier** is an infinite-use item that can capture and transport any individual birds.
+<img src="https://i.imgur.com/MA9o8m3.png" width=500><br>
+* <img src='https://i.postimg.cc/R03HwC6P/bird-carrier.png' width=30> **Bird Carrier** is an infinite-use item that can capture and transport any individual birds.<br>
+<img src="https://i.imgur.com/rVE1ylm.png" width=500><br>
 * <img src="https://i.imgur.com/cXZieZ1.png" width=30> **Fishing Net** is an infinite-use item that can capture and transport any individual aquatic creatures.
-* **Fishing Bin** is a storage item for fish.
-* **Field Guide** is a reference item for the mod.
+<img src="https://i.imgur.com/nlvtRfF.png" width=500><br>
+* <img src="https://i.imgur.com/FxK0A3Y.png" width = 30> **Fishing Bin** is a storage item for fish.
+<br><img src="https://i.imgur.com/qns7xk1.png" width=500><br>
+* <img src="https://i.imgur.com/J12bybj.png" width = 30> **Field Guide** is a reference item for the mod.
+<img src="https://i.imgur.com/5GsYf6b.png" width = 500>
 
 ## Fish Buckets
-The following fish can be caught and transported in buckets: Koi, Dottyback, Pike, Guppy, Arowana, Cherry Shrimp, Gourami, Goldfish, Ranchu, Fire Goby, Blue Tang, Trout, Flame Angelfish, Red Snapper, Tiger Barb, Arapaima, Piranha, Tambaqui, Elephant Nose Fish, Clownfish, Lookdown, Sea Dragon, Mantis Shrimp, Trumpetfish, Parrotfish, and Tetra.
+The following fish can be caught and transported in buckets: Koi, Dottyback, Pike (Pre-1.20.1), Guppy, Arowana, Cherry Shrimp, Gourami, Goldfish, Ranchu, Fire Goby, Blue Tang, Trout, Flame Angelfish, Red Snapper, Tiger Barb, Arapaima, Piranha, Tambaqui, Elephant Nose Fish, Clownfish, Lookdown, Sea Dragon, Mantis Shrimp, Trumpetfish, Parrotfish, and Tetra.
 
 ## Food
 ### Fish & Seafood
