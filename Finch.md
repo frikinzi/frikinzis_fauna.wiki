@@ -7,6 +7,8 @@
 
 A **Finch** is a passive tamable mob. They were added in the 1.5.0 Color Update. The model and zebra finch texture were made by P-Plum.
 
+Variants 12-16 were added in the 1.8.0 Exploration Update.
+
 ## Behavior
 ### Movement
 Finches fly randomly and prefer to fly towards tree tops. They will swim when in contact with water. Being diurnal, they sleep at night.
@@ -36,6 +38,11 @@ Finches spawn in savannahs in groups of 3-5.
 | 9 | Tricolored Parrotfinch | <img src='https://i.imgur.com/wJbxrJd.png' width=100> |
 | 10 | Purple Grenadier | <img src='https://i.imgur.com/N9Myr8B.png' width=100> |
 | 11 | European Goldfinch | <img src='https://i.imgur.com/pE5RjFw.png' width=100> |
+| 12 | House Finch | <img src="https://i.imgur.com/Bpzv7BO.png" width=100><img src='https://i.imgur.com/A0FnfOB.png' width=100> |
+| 13 | Star Finch | <img src="https://i.imgur.com/7khppS8.png" width=100> |
+| 14 | Red-Cheeked Cordon-Bleu | <img src="https://i.imgur.com/zDA8xLm.png" width=100><img src='https://i.imgur.com/BCZu2p7.png' width=100> |
+| 15 | Diamond Firetail | <img src="https://i.imgur.com/ZlBfM1F.png" width=100> |
+| 16 | American Gold Finch | <img src="https://i.imgur.com/4gpu72y.png" width=100><img src='https://i.imgur.com/LZHG0Hf.png' width=100> |
 
 ## Gallery
 
