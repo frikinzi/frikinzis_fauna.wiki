@@ -29,6 +29,11 @@ Ibises can be bred using crab pincers, gourami or goldfish.
 | 4 | Madagascan Ibis | <img src='https://i.imgur.com/xUhPKSd.png' width=100> |
 | 5 | Crested Ibis | <img src='https://i.imgur.com/fovv2tL.png' width=100> |
 | 6 | Southern Bald Headed Ibis | <img src='https://i.imgur.com/Xd7ymc0.png' width=100> |
+| 7 | Northern Bald Headed Ibis | <img src='https://i.imgur.com/myJQ4Kp.png' width=100> |
+| 8 | American White Ibis | <img src='https://i.imgur.com/9RkKCuD.png' width=100> |
+| 9 | Glossy Ibis | <img src='https://i.imgur.com/MsTuQ12.png' width=100> |
+| 10 | Australian White Ibis | <img src='https://i.imgur.com/C4SdpqV.png' width=100> |
+| 11 | Hadada Ibis | <img src='https://i.imgur.com/f2uUVXS.png' width=100> |
 
 # Gallery
 
