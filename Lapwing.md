@@ -29,6 +29,8 @@ Lapwings drop 1-2 <img src="https://static.wikia.nocookie.net/minecraft_gamepedi
 | 3 | Northern Lapwing | <img src='https://i.imgur.com/Nt26OQD.png' width=100> |
 | 4 | Masked Lapwing | <img src='https://i.imgur.com/delEBzn.png' width=100> |
 | 5 | Sociable Lapwing | <img src='https://i.imgur.com/anWdbkA.png' width=100> |
+| 6 | Southern Lapwing | <img src='https://i.imgur.com/0JTZHGB.png' width=100> |
+| 7 | Banded Lapwing | <img src='https://i.imgur.com/kycVASb.png' width=100> |
 
 # Gallery
 
