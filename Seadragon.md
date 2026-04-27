@@ -16,10 +16,10 @@ Sea dragons drift slowly through the water.
 Sea dragons are shy and will flee from players within 8 blocks.
 
 ## Breeding
-Sea dragons can be fed Fish Food to breed. They are solitary and always spawn alone.
+Sea dragons can be fed Fish Food to breed. 
 
 # Spawn
-Sea dragons spawn in hot ocean biomes (i.e. coral reefs).
+Sea dragons spawn in hot ocean biomes (i.e. coral reefs). They are solitary and always spawn alone.
 
 Ruby sea dragons have a 0.5% chance to spawn, while the other variants each have a 49.75% chance to spawn. 
 
