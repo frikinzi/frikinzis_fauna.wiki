@@ -1,7 +1,7 @@
 I thank my amazing team (Kiew) and all the helpers along the way. The mod would have not been possible without the generous help of all of these people.
 
 # Developer
-**Frikinzi** - me, one of the artists, modelers and the coder. I started modeling in June 2021 because of my frustration at the lack of birds and freshwater fish in Minecraft mods. I was heavily inspired by other animal mods such as Pawprints, ZAWA, better animals plus, etc.
+**Frikinzi** - me. I am a modeler/texturer and the coder. I started modeling in June 2021 because of my frustration at the lack of birds and freshwater fish in Minecraft mods. I was heavily inspired by other animal mods such as Pawprints, ZAWA, better animals plus, etc.
 
 # Artists
 **Kiew** - Kiew is an artist who has contributed most of the recent new birds and fish. Many of people's favorites were modeled and textured by Kiew (including the arapaima, secretarybird, etc.)
